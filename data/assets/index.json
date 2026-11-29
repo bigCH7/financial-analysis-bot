@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T22:09:50.462236+00:00",
-  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2026-11-28 22:00 UTC_",
+  "generated_at": "2026-11-29T22:09:42.330599+00:00",
+  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2026-11-29 22:00 UTC_",
   "assets": [
     {
       "asset": "bitcoin",
@@ -9,10 +9,10 @@
       "market_type": "crypto",
       "details_page": "btc.html",
       "price": {
-        "current_usd": 59298.0,
+        "current_usd": 59488.0,
         "change_24h_pct": 1.39,
-        "change_7d_pct": -1.37,
-        "change_30d_pct": -23.82
+        "change_7d_pct": -2.75,
+        "change_30d_pct": -23.02
       },
       "indicators": {
         "trend": "DOWNTREND",
@@ -23,9 +23,9 @@
         "verdict": "Neutral / fair-value zone",
         "band": "fair",
         "summary_line": "Fair - Balanced growth profile - Elevated regulatory risk.",
-        "score": 55.9
+        "score": 58.2
       },
-      "updated_at": "2026-11-28T22:09:50.459298+00:00",
+      "updated_at": "2026-11-29T22:09:42.327830+00:00",
       "source": {
         "short_term": "live"
       }
@@ -37,10 +37,10 @@
       "market_type": "crypto",
       "details_page": "eth.html",
       "price": {
-        "current_usd": 1644.0,
+        "current_usd": 1642.0,
         "change_24h_pct": 1.37,
-        "change_7d_pct": -2.33,
-        "change_30d_pct": -26.93
+        "change_7d_pct": -4.63,
+        "change_30d_pct": -26.78
       },
       "indicators": {
         "trend": "DOWNTREND",
@@ -51,9 +51,9 @@
         "verdict": "Neutral / fair-value zone",
         "band": "fair",
         "summary_line": "Fair - Balanced growth profile - Elevated regulatory risk.",
-        "score": 57.2
+        "score": 56.6
       },
-      "updated_at": "2026-11-28T22:09:50.460262+00:00",
+      "updated_at": "2026-11-29T22:09:42.328598+00:00",
       "source": {
         "short_term": "live"
       }
@@ -81,7 +81,7 @@
         "summary_line": "Undervalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 82.9
       },
-      "updated_at": "2026-11-28T22:09:50.460642+00:00",
+      "updated_at": "2026-11-29T22:09:42.328964+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -109,7 +109,7 @@
         "summary_line": "Overvalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 22.9
       },
-      "updated_at": "2026-11-28T22:09:50.460954+00:00",
+      "updated_at": "2026-11-29T22:09:42.329338+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -137,7 +137,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-11-28T22:09:50.461266+00:00",
+      "updated_at": "2026-11-29T22:09:42.329655+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -165,7 +165,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-11-28T22:09:50.461624+00:00",
+      "updated_at": "2026-11-29T22:09:42.329934+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -193,13 +193,27 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-11-28T22:09:50.461946+00:00",
+      "updated_at": "2026-11-29T22:09:42.330233+00:00",
       "source": {
         "short_term": "unavailable"
       }
     }
   ],
   "overview_news": [
+    {
+      "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+      "url": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+      "published_at": "Sun, 29 Nov 2026 18:27:05 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "Binance founder CZ blasts \u2018outrageously false\u2019 Netflix FTX show \u2018The Altruists\u2019",
+      "url": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
+      "published_at": "Sun, 29 Nov 2026 12:43:57 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
     {
       "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
       "url": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
@@ -253,20 +267,6 @@
       "title": "Bitcoin on course to end seven-week losing streak while trailing stock rebound",
       "url": "https://www.coindesk.com/markets/2026/11/27/bitcoin-on-course-to-end-seven-week-losing-streak-while-trailing-stock-rebound",
       "published_at": "Fri, 27 Nov 2026 11:45:47 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "Live updates: Bitcoin's Thanksgiving gains prove fleeting",
-      "url": "https://www.coindesk.com/tech/2026/11/27/live-news-bitcoin-rebounds-above-usd61-000-as-ai-stocks-lead-premarket-gains",
-      "published_at": "Fri, 27 Nov 2026 11:34:37 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "Next ECB chief favors tokenized bank deposits over stablecoins and bitcoin",
-      "url": "https://www.coindesk.com/policy/2026/11/27/next-ecb-chief-favors-tokenized-bank-deposits-over-stablecoins-and-bitcoin",
-      "published_at": "Fri, 27 Nov 2026 11:22:42 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     }
