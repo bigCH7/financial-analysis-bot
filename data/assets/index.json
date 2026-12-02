@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T05:40:51.462449+00:00",
-  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2026-12-01 05:31 UTC_",
+  "generated_at": "2026-12-02T13:00:53.420514+00:00",
+  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2026-12-02 12:52 UTC_",
   "assets": [
     {
       "asset": "bitcoin",
@@ -9,10 +9,10 @@
       "market_type": "crypto",
       "details_page": "btc.html",
       "price": {
-        "current_usd": 60412.0,
+        "current_usd": 59947.0,
         "change_24h_pct": 1.39,
-        "change_7d_pct": 1.09,
-        "change_30d_pct": -22.84
+        "change_7d_pct": -0.71,
+        "change_30d_pct": -21.85
       },
       "indicators": {
         "trend": "UPTREND",
@@ -22,10 +22,10 @@
       "valuation": {
         "verdict": "Constructive long-term setup",
         "band": "undervalued",
-        "summary_line": "Undervalued - Strong growth profile - Elevated regulatory risk.",
-        "score": 64.5
+        "summary_line": "Undervalued - Balanced growth profile - Elevated regulatory risk.",
+        "score": 62.5
       },
-      "updated_at": "2026-12-01T05:40:51.459678+00:00",
+      "updated_at": "2026-12-02T13:00:53.417586+00:00",
       "source": {
         "short_term": "live"
       }
@@ -37,10 +37,10 @@
       "market_type": "crypto",
       "details_page": "eth.html",
       "price": {
-        "current_usd": 1696.0,
+        "current_usd": 1682.0,
         "change_24h_pct": 1.37,
-        "change_7d_pct": 1.07,
-        "change_30d_pct": -25.42
+        "change_7d_pct": -0.49,
+        "change_30d_pct": -25.24
       },
       "indicators": {
         "trend": "UPTREND",
@@ -51,9 +51,9 @@
         "verdict": "Constructive long-term setup",
         "band": "undervalued",
         "summary_line": "Undervalued - Strong growth profile - Elevated regulatory risk.",
-        "score": 65.1
+        "score": 61.7
       },
-      "updated_at": "2026-12-01T05:40:51.460449+00:00",
+      "updated_at": "2026-12-02T13:00:53.418497+00:00",
       "source": {
         "short_term": "live"
       }
@@ -81,7 +81,7 @@
         "summary_line": "Undervalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 82.9
       },
-      "updated_at": "2026-12-01T05:40:51.460850+00:00",
+      "updated_at": "2026-12-02T13:00:53.418907+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -109,7 +109,7 @@
         "summary_line": "Overvalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 22.9
       },
-      "updated_at": "2026-12-01T05:40:51.461156+00:00",
+      "updated_at": "2026-12-02T13:00:53.419223+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -137,7 +137,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-01T05:40:51.461501+00:00",
+      "updated_at": "2026-12-02T13:00:53.419559+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -165,7 +165,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-01T05:40:51.461827+00:00",
+      "updated_at": "2026-12-02T13:00:53.419928+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -193,7 +193,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-01T05:40:51.462135+00:00",
+      "updated_at": "2026-12-02T13:00:53.420228+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -201,72 +201,72 @@
   ],
   "overview_news": [
     {
-      "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
-      "url": "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc",
-      "published_at": "Tue, 01 Dec 2026 04:24:06 +0000",
+      "title": "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize",
+      "published_at": "Wed, 02 Dec 2026 12:33:53 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
-      "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
-      "published_at": "Mon, 30 Nov 2026 23:29:27 +0000",
+      "title": "Russia's top stock exchange logs only 50 crypto trades on first day",
+      "url": "https://www.coindesk.com/business/2026/12/02/russia-s-top-stock-exchange-logs-only-50-crypto-trades-on-day-one",
+      "published_at": "Wed, 02 Dec 2026 12:09:21 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "U.S. Senate committee advances CFTC nominees to final vote",
-      "url": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
-      "published_at": "Mon, 30 Nov 2026 23:14:31 +0000",
+      "title": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
+      "url": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
+      "published_at": "Wed, 02 Dec 2026 11:45:51 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
-      "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
-      "published_at": "Mon, 30 Nov 2026 20:38:01 +0000",
+      "title": "Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs",
+      "url": "https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs",
+      "published_at": "Wed, 02 Dec 2026 11:22:38 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "AI shopping agents reached half of Black Friday merchants but handled under 1% of orders",
-      "url": "https://www.coindesk.com/business/2026/11/30/ai-shopping-agents-reached-half-of-black-friday-merchants-but-handled-under-1-of-orders",
-      "published_at": "Mon, 30 Nov 2026 19:09:31 +0000",
+      "title": "World\u2019s second-largest Perp DEX opens registrations for its VAR token airdrop",
+      "url": "https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop",
+      "published_at": "Wed, 02 Dec 2026 08:14:35 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Quantum-resistant signatures for bitcoin wallets proposed by Localhost",
-      "url": "https://www.coindesk.com/markets/2026/11/30/do-not-publish-quantum-resistant-signatures-for-bitcoin-wallets-proposed-by-localhost",
-      "published_at": "Mon, 30 Nov 2026 17:02:15 +0000",
+      "title": "Kalshi to stop taking sports bets from New Yorkers under 21",
+      "url": "https://www.coindesk.com/markets/2026/12/02/kalshi-to-stop-taking-sports-bets-from-new-yorkers-under-21",
+      "published_at": "Wed, 02 Dec 2026 07:13:47 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Trump-backed World Liberty cut $112 million in debt while other crypto lenders struggled to withdraw cash",
-      "url": "https://www.coindesk.com/markets/2026/11/30/trump-backed-world-liberty-owed-usd100-million-to-a-pool-where-it-held-54-of-deposits",
-      "published_at": "Mon, 30 Nov 2026 16:50:00 +0000",
+      "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
+      "url": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
+      "published_at": "Wed, 02 Dec 2026 07:03:17 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool",
-      "url": "https://www.coindesk.com/business/2026/11/30/galaxy-digital-leads-usd103-million-deal-to-help-unfreeze-sky-s-stusds-lending-pool",
-      "published_at": "Mon, 30 Nov 2026 16:47:12 +0000",
+      "title": "Hedge funds have dumped their bitcoin shorts and it's not necessarily bullish",
+      "url": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish",
+      "published_at": "Wed, 02 Dec 2026 05:16:57 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "DATs are attracting activist investors. Here\u2019s what shareholders can expect",
-      "url": "https://www.coindesk.com/opinion/2026/11/30/dats-are-attracting-activist-investors-here-s-what-shareholders-can-expect",
-      "published_at": "Mon, 30 Nov 2026 15:53:47 +0000",
+      "title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
+      "url": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
+      "published_at": "Wed, 02 Dec 2026 04:49:30 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Malaysia\u2019s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
-      "url": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in",
-      "published_at": "Mon, 30 Nov 2026 15:25:16 +0000",
+      "title": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
+      "url": "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks",
+      "published_at": "Wed, 02 Dec 2026 04:39:13 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     }
