@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T13:00:53.420514+00:00",
-  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2026-12-02 12:52 UTC_",
+  "generated_at": "2026-12-03T17:09:57.549563+00:00",
+  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2026-12-03 17:00 UTC_",
   "assets": [
     {
       "asset": "bitcoin",
@@ -9,23 +9,23 @@
       "market_type": "crypto",
       "details_page": "btc.html",
       "price": {
-        "current_usd": 59947.0,
+        "current_usd": 53980.0,
         "change_24h_pct": 1.39,
-        "change_7d_pct": -0.71,
-        "change_30d_pct": -21.85
+        "change_7d_pct": -10.79,
+        "change_30d_pct": -30.24
       },
       "indicators": {
-        "trend": "UPTREND",
-        "momentum": "WEAK",
+        "trend": "DOWNTREND",
+        "momentum": "STRONG",
         "volatility": "NORMAL"
       },
       "valuation": {
-        "verdict": "Constructive long-term setup",
+        "verdict": "Undervalued / High-conviction zone",
         "band": "undervalued",
-        "summary_line": "Undervalued - Balanced growth profile - Elevated regulatory risk.",
-        "score": 62.5
+        "summary_line": "Undervalued - Strong growth profile - Elevated regulatory risk.",
+        "score": 76.7
       },
-      "updated_at": "2026-12-02T13:00:53.417586+00:00",
+      "updated_at": "2026-12-03T17:09:57.546964+00:00",
       "source": {
         "short_term": "live"
       }
@@ -37,23 +37,23 @@
       "market_type": "crypto",
       "details_page": "eth.html",
       "price": {
-        "current_usd": 1682.0,
+        "current_usd": 1612.0,
         "change_24h_pct": 1.37,
-        "change_7d_pct": -0.49,
-        "change_30d_pct": -25.24
+        "change_7d_pct": -4.52,
+        "change_30d_pct": -29.11
       },
       "indicators": {
-        "trend": "UPTREND",
-        "momentum": "WEAK",
+        "trend": "DOWNTREND",
+        "momentum": "STRONG",
         "volatility": "NORMAL"
       },
       "valuation": {
         "verdict": "Constructive long-term setup",
         "band": "undervalued",
         "summary_line": "Undervalued - Strong growth profile - Elevated regulatory risk.",
-        "score": 61.7
+        "score": 73.1
       },
-      "updated_at": "2026-12-02T13:00:53.418497+00:00",
+      "updated_at": "2026-12-03T17:09:57.548081+00:00",
       "source": {
         "short_term": "live"
       }
@@ -81,7 +81,7 @@
         "summary_line": "Undervalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 82.9
       },
-      "updated_at": "2026-12-02T13:00:53.418907+00:00",
+      "updated_at": "2026-12-03T17:09:57.548377+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -109,7 +109,7 @@
         "summary_line": "Overvalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 22.9
       },
-      "updated_at": "2026-12-02T13:00:53.419223+00:00",
+      "updated_at": "2026-12-03T17:09:57.548617+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -137,7 +137,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-02T13:00:53.419559+00:00",
+      "updated_at": "2026-12-03T17:09:57.548833+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -165,7 +165,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-02T13:00:53.419928+00:00",
+      "updated_at": "2026-12-03T17:09:57.549068+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -193,7 +193,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-02T13:00:53.420228+00:00",
+      "updated_at": "2026-12-03T17:09:57.549283+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -201,72 +201,72 @@
   ],
   "overview_news": [
     {
-      "title": "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize",
-      "published_at": "Wed, 02 Dec 2026 12:33:53 +0000",
+      "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
+      "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+      "published_at": "Thu, 03 Dec 2026 17:03:38 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Russia's top stock exchange logs only 50 crypto trades on first day",
-      "url": "https://www.coindesk.com/business/2026/12/02/russia-s-top-stock-exchange-logs-only-50-crypto-trades-on-day-one",
-      "published_at": "Wed, 02 Dec 2026 12:09:21 +0000",
+      "title": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/12/03/crypto-for-advisors-crypto-markets-priced-anthropic-before-wall-street-did",
+      "published_at": "Thu, 03 Dec 2026 16:00:00 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Spot bitcoin ETF outflow streak hits 10 days as price rebound fades",
-      "url": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades",
-      "published_at": "Wed, 02 Dec 2026 11:45:51 +0000",
+      "title": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
+      "url": "https://www.coindesk.com/tech/2026/12/03/bitcoin-s-quantum-fears-are-getting-ahead-of-the-evidence-casa-s-jameson-lopp-says",
+      "published_at": "Thu, 03 Dec 2026 15:26:36 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs",
-      "url": "https://www.coindesk.com/markets/2026/12/02/amazon-releases-free-coding-ai-tool-ergo-that-takes-on-anthropic-a-company-it-backs",
-      "published_at": "Wed, 02 Dec 2026 11:22:38 +0000",
+      "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
+      "url": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027",
+      "published_at": "Thu, 03 Dec 2026 14:32:11 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "World\u2019s second-largest Perp DEX opens registrations for its VAR token airdrop",
-      "url": "https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop",
-      "published_at": "Wed, 02 Dec 2026 08:14:35 +0000",
+      "title": "Sequoia backs new crypto trading tech platform Twilight",
+      "url": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
+      "published_at": "Thu, 03 Dec 2026 14:00:00 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Kalshi to stop taking sports bets from New Yorkers under 21",
-      "url": "https://www.coindesk.com/markets/2026/12/02/kalshi-to-stop-taking-sports-bets-from-new-yorkers-under-21",
-      "published_at": "Wed, 02 Dec 2026 07:13:47 +0000",
+      "title": "Polygon brings payments to rival Base, even though its POL token gets no fees",
+      "url": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
+      "published_at": "Thu, 03 Dec 2026 13:45:02 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
-      "url": "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments",
-      "published_at": "Wed, 02 Dec 2026 07:03:17 +0000",
+      "title": "As bitcoin wilts, there\u2019s one crypto-market sector that\u2019s forging ahead",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead",
+      "published_at": "Thu, 03 Dec 2026 12:38:49 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Hedge funds have dumped their bitcoin shorts and it's not necessarily bullish",
-      "url": "https://www.coindesk.com/markets/2026/12/02/hedge-funds-have-dumped-their-bitcoin-shorts-and-its-not-necessarily-bullish",
-      "published_at": "Wed, 02 Dec 2026 05:16:57 +0000",
+      "title": "Zcash moves closer to quantum-safe transactions with new upgrade targeted in weeks",
+      "url": "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift",
+      "published_at": "Thu, 03 Dec 2026 12:10:56 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
-      "url": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
-      "published_at": "Wed, 02 Dec 2026 04:49:30 +0000",
+      "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
+      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
+      "published_at": "Thu, 03 Dec 2026 11:48:26 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
-      "url": "https://www.coindesk.com/tech/2026/12/02/ripple-and-xrp-ledger-validators-pause-lending-launch-after-last-minute-checks",
-      "published_at": "Wed, 02 Dec 2026 04:39:13 +0000",
+      "title": "South Korea delays crypto income tax for fourth time",
+      "url": "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time",
+      "published_at": "Thu, 03 Dec 2026 11:18:48 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     }
