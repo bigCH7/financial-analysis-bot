@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T17:09:57.549563+00:00",
-  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2026-12-03 17:00 UTC_",
+  "generated_at": "2026-12-04T22:28:28.057323+00:00",
+  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2026-12-04 22:19 UTC_",
   "assets": [
     {
       "asset": "bitcoin",
@@ -9,10 +9,10 @@
       "market_type": "crypto",
       "details_page": "btc.html",
       "price": {
-        "current_usd": 53980.0,
+        "current_usd": 48005.0,
         "change_24h_pct": 1.39,
-        "change_7d_pct": -10.79,
-        "change_30d_pct": -30.24
+        "change_7d_pct": -19.82,
+        "change_30d_pct": -40.32
       },
       "indicators": {
         "trend": "DOWNTREND",
@@ -20,12 +20,12 @@
         "volatility": "NORMAL"
       },
       "valuation": {
-        "verdict": "Undervalued / High-conviction zone",
+        "verdict": "Constructive long-term setup",
         "band": "undervalued",
         "summary_line": "Undervalued - Strong growth profile - Elevated regulatory risk.",
-        "score": 76.7
+        "score": 73.0
       },
-      "updated_at": "2026-12-03T17:09:57.546964+00:00",
+      "updated_at": "2026-12-04T22:28:28.054727+00:00",
       "source": {
         "short_term": "live"
       }
@@ -37,10 +37,10 @@
       "market_type": "crypto",
       "details_page": "eth.html",
       "price": {
-        "current_usd": 1612.0,
+        "current_usd": 1497.0,
         "change_24h_pct": 1.37,
-        "change_7d_pct": -4.52,
-        "change_30d_pct": -29.11
+        "change_7d_pct": -9.91,
+        "change_30d_pct": -38.24
       },
       "indicators": {
         "trend": "DOWNTREND",
@@ -51,9 +51,9 @@
         "verdict": "Constructive long-term setup",
         "band": "undervalued",
         "summary_line": "Undervalued - Strong growth profile - Elevated regulatory risk.",
-        "score": 73.1
+        "score": 71.9
       },
-      "updated_at": "2026-12-03T17:09:57.548081+00:00",
+      "updated_at": "2026-12-04T22:28:28.055636+00:00",
       "source": {
         "short_term": "live"
       }
@@ -81,7 +81,7 @@
         "summary_line": "Undervalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 82.9
       },
-      "updated_at": "2026-12-03T17:09:57.548377+00:00",
+      "updated_at": "2026-12-04T22:28:28.056052+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -109,7 +109,7 @@
         "summary_line": "Overvalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 22.9
       },
-      "updated_at": "2026-12-03T17:09:57.548617+00:00",
+      "updated_at": "2026-12-04T22:28:28.056313+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -137,7 +137,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-03T17:09:57.548833+00:00",
+      "updated_at": "2026-12-04T22:28:28.056571+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -165,7 +165,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-03T17:09:57.549068+00:00",
+      "updated_at": "2026-12-04T22:28:28.056843+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -193,7 +193,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-03T17:09:57.549283+00:00",
+      "updated_at": "2026-12-04T22:28:28.057090+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -201,72 +201,72 @@
   ],
   "overview_news": [
     {
-      "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
-      "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
-      "published_at": "Thu, 03 Dec 2026 17:03:38 +0000",
+      "title": "Bitcoin\u2019s plunge raises liquidation risk for Trump Media\u2019s $200 million loan",
+      "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
+      "published_at": "Fri, 04 Dec 2026 20:22:40 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
-      "url": "https://www.coindesk.com/coindesk-indices/2026/12/03/crypto-for-advisors-crypto-markets-priced-anthropic-before-wall-street-did",
-      "published_at": "Thu, 03 Dec 2026 16:00:00 +0000",
+      "title": "U.S. CFTC issues prediction markets rule to ensure trades are in public interest",
+      "url": "https://www.coindesk.com/policy/2026/12/04/u-s-cftc-issues-prediction-markets-rule-to-ensure-trades-are-in-public-interest",
+      "published_at": "Fri, 04 Dec 2026 17:11:04 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Bitcoin's quantum fears are getting ahead of the evidence: Longtime cypherpunk Jameson Lopp",
-      "url": "https://www.coindesk.com/tech/2026/12/03/bitcoin-s-quantum-fears-are-getting-ahead-of-the-evidence-casa-s-jameson-lopp-says",
-      "published_at": "Thu, 03 Dec 2026 15:26:36 +0000",
+      "title": "Bitcoin adds to plunge, falling under $50,000 for first time in nearly three years",
+      "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
+      "published_at": "Fri, 04 Dec 2026 16:40:07 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
-      "url": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027",
-      "published_at": "Thu, 03 Dec 2026 14:32:11 +0000",
+      "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
+      "url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
+      "published_at": "Fri, 04 Dec 2026 15:10:31 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Sequoia backs new crypto trading tech platform Twilight",
-      "url": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
-      "published_at": "Thu, 03 Dec 2026 14:00:00 +0000",
+      "title": "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%",
+      "url": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
+      "published_at": "Fri, 04 Dec 2026 13:32:32 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Polygon brings payments to rival Base, even though its POL token gets no fees",
-      "url": "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees",
-      "published_at": "Thu, 03 Dec 2026 13:45:02 +0000",
+      "title": "Quantum security scare aside, don\u2019t forget the dollar and U.S. payrolls data",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
+      "published_at": "Fri, 04 Dec 2026 12:17:26 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "As bitcoin wilts, there\u2019s one crypto-market sector that\u2019s forging ahead",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead",
-      "published_at": "Thu, 03 Dec 2026 12:38:49 +0000",
+      "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
+      "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
+      "published_at": "Fri, 04 Dec 2026 11:55:07 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Zcash moves closer to quantum-safe transactions with new upgrade targeted in weeks",
-      "url": "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift",
-      "published_at": "Thu, 03 Dec 2026 12:10:56 +0000",
+      "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
+      "url": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
+      "published_at": "Fri, 04 Dec 2026 11:20:46 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Bitcoin sinks to lowest since 2024 as NSA and Cloudflare warnings stoke cryptography fears",
-      "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-sinks-to-lowest-since-2024-as-nsa-and-cloudflare-warnings-stoke-cryptography-fears",
-      "published_at": "Thu, 03 Dec 2026 11:48:26 +0000",
+      "title": "Ark buys the market slump with biggest Coinbase, Circle purchases in months",
+      "url": "https://www.coindesk.com/markets/2026/12/04/ark-buys-the-market-slump-with-biggest-coinbase-circle-purchases-in-months",
+      "published_at": "Fri, 04 Dec 2026 11:01:10 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "South Korea delays crypto income tax for fourth time",
-      "url": "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time",
-      "published_at": "Thu, 03 Dec 2026 11:18:48 +0000",
+      "title": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
+      "url": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
+      "published_at": "Fri, 04 Dec 2026 11:00:12 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     }

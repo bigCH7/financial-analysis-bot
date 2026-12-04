@@ -1,12 +1,12 @@
 # Short-Term Crypto Tactical Brief
 
-_Generated automatically - 2026-12-03 17:08 UTC_
+_Generated automatically - 2026-12-04 22:26 UTC_
 
 ## Bitcoin (BTC)
 
-- **Current price:** $53,980
-- **7D change:** -10.79%
-- **30D change:** -30.24%
+- **Current price:** $48,005
+- **7D change:** -19.82%
+- **30D change:** -40.32%
 - **Trend:** **DOWNTREND**
 - **Momentum:** **STRONG**
 - **Volatility:** **NORMAL**
@@ -19,13 +19,13 @@ _Generated automatically - 2026-12-03 17:08 UTC_
 
 ### Momentum Engine
 
-- **Speedometer (EMA20/EMA50):** $55,439 / $57,441.
-- **Velocity (ROC 6h / 24h):** +2.16% / -9.59%.
-- **Stamina meter (RSI 14):** 28.3
+- **Speedometer (EMA20/EMA50):** $50,397 / $52,774.
+- **Velocity (ROC 6h / 24h):** -5.29% / -10.54%.
+- **Stamina meter (RSI 14):** 25.4
 
 ### Truth Layer (Order Flow & Volume)
 
-- **CVD proxy:** -563.24%.
+- **CVD proxy:** -660.37%.
 - **Validation:** Volume proxy is broadly aligned with price direction.
 - **Order-book imbalance (OBI):** unavailable.
 - **Depth note:** Order book unavailable.
@@ -38,9 +38,9 @@ _Generated automatically - 2026-12-03 17:08 UTC_
 
 ### Tactical Levels
 
-- **Battle Zone (Support):** $53,980
+- **Battle Zone (Support):** $48,005
 - **Target (Resistance):** $59,963
-- **Stop-loss (ATR proxy):** $53,631
+- **Stop-loss (ATR proxy):** $47,550
 
 ### Final Entry Signal
 
@@ -51,9 +51,9 @@ _Generated automatically - 2026-12-03 17:08 UTC_
 
 ## Ethereum (ETH)
 
-- **Current price:** $1,612
-- **7D change:** -4.52%
-- **30D change:** -29.11%
+- **Current price:** $1,497
+- **7D change:** -9.91%
+- **30D change:** -38.24%
 - **Trend:** **DOWNTREND**
 - **Momentum:** **STRONG**
 - **Volatility:** **NORMAL**
@@ -66,13 +66,13 @@ _Generated automatically - 2026-12-03 17:08 UTC_
 
 ### Momentum Engine
 
-- **Speedometer (EMA20/EMA50):** $1,593 / $1,626.
-- **Velocity (ROC 6h / 24h):** +6.17% / -3.47%.
-- **Stamina meter (RSI 14):** 42.2
+- **Speedometer (EMA20/EMA50):** $1,556 / $1,583.
+- **Velocity (ROC 6h / 24h):** -3.89% / -8.49%.
+- **Stamina meter (RSI 14):** 33.6
 
 ### Truth Layer (Order Flow & Volume)
 
-- **CVD proxy:** -619.36%.
+- **CVD proxy:** -698.68%.
 - **Validation:** Volume proxy is broadly aligned with price direction.
 - **Order-book imbalance (OBI):** unavailable.
 - **Depth note:** Order book unavailable.
@@ -85,9 +85,9 @@ _Generated automatically - 2026-12-03 17:08 UTC_
 
 ### Tactical Levels
 
-- **Battle Zone (Support):** $1,612
+- **Battle Zone (Support):** $1,497
 - **Target (Resistance):** $1,664
-- **Stop-loss (ATR proxy):** $1,602
+- **Stop-loss (ATR proxy):** $1,485
 
 ### Final Entry Signal
 
