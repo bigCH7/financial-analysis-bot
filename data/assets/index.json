@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T22:17:55.948472+00:00",
-  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2026-12-05 22:08 UTC_",
+  "generated_at": "2026-12-06T22:24:07.673243+00:00",
+  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2026-12-06 22:15 UTC_",
   "assets": [
     {
       "asset": "bitcoin",
@@ -9,10 +9,10 @@
       "market_type": "crypto",
       "details_page": "btc.html",
       "price": {
-        "current_usd": 43697.0,
+        "current_usd": 46244.0,
         "change_24h_pct": 1.39,
-        "change_7d_pct": -26.35,
-        "change_30d_pct": -42.51
+        "change_7d_pct": -22.88,
+        "change_30d_pct": -38.97
       },
       "indicators": {
         "trend": "DOWNTREND",
@@ -23,9 +23,9 @@
         "verdict": "Constructive long-term setup",
         "band": "undervalued",
         "summary_line": "Undervalued - Strong growth profile - Elevated regulatory risk.",
-        "score": 73.3
+        "score": 63.1
       },
-      "updated_at": "2026-12-05T22:17:55.947062+00:00",
+      "updated_at": "2026-12-06T22:24:07.670641+00:00",
       "source": {
         "short_term": "live"
       }
@@ -37,10 +37,10 @@
       "market_type": "crypto",
       "details_page": "eth.html",
       "price": {
-        "current_usd": 1343.0,
+        "current_usd": 1437.0,
         "change_24h_pct": 1.37,
-        "change_7d_pct": -18.45,
-        "change_30d_pct": -39.95
+        "change_7d_pct": -13.19,
+        "change_30d_pct": -35.76
       },
       "indicators": {
         "trend": "DOWNTREND",
@@ -51,9 +51,9 @@
         "verdict": "Constructive long-term setup",
         "band": "undervalued",
         "summary_line": "Undervalued - Strong growth profile - Elevated regulatory risk.",
-        "score": 71.5
+        "score": 70.5
       },
-      "updated_at": "2026-12-05T22:17:55.947611+00:00",
+      "updated_at": "2026-12-06T22:24:07.671385+00:00",
       "source": {
         "short_term": "live"
       }
@@ -81,7 +81,7 @@
         "summary_line": "Undervalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 82.9
       },
-      "updated_at": "2026-12-05T22:17:55.947797+00:00",
+      "updated_at": "2026-12-06T22:24:07.671736+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -109,7 +109,7 @@
         "summary_line": "Overvalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 22.9
       },
-      "updated_at": "2026-12-05T22:17:55.947961+00:00",
+      "updated_at": "2026-12-06T22:24:07.672054+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -137,7 +137,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-05T22:17:55.948093+00:00",
+      "updated_at": "2026-12-06T22:24:07.672362+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -165,7 +165,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-05T22:17:55.948226+00:00",
+      "updated_at": "2026-12-06T22:24:07.672656+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -193,7 +193,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-05T22:17:55.948355+00:00",
+      "updated_at": "2026-12-06T22:24:07.672940+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -201,7 +201,21 @@
   ],
   "overview_news": [
     {
-      "title": "Bitcoin rebounds to $44,600 as OpenAI, Anthropic downplay encryption threat",
+      "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+      "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+      "published_at": "Sun, 06 Dec 2026 19:30:00 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
+      "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+      "published_at": "Sun, 06 Dec 2026 16:31:23 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
       "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
       "published_at": "Sat, 05 Dec 2026 17:56:00 +0000",
       "source": "CoinDesk",
@@ -253,20 +267,6 @@
       "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
       "url": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
       "published_at": "Fri, 04 Dec 2026 23:59:34 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
-      "url": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
-      "published_at": "Fri, 04 Dec 2026 23:51:40 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
-      "url": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
-      "published_at": "Fri, 04 Dec 2026 23:08:22 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     }
