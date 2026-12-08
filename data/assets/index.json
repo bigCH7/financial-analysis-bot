@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T22:24:07.673243+00:00",
-  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2026-12-06 22:15 UTC_",
+  "generated_at": "2026-12-08T04:08:10.253016+00:00",
+  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2026-12-08 03:59 UTC_",
   "assets": [
     {
       "asset": "bitcoin",
@@ -9,23 +9,23 @@
       "market_type": "crypto",
       "details_page": "btc.html",
       "price": {
-        "current_usd": 46244.0,
+        "current_usd": 47058.0,
         "change_24h_pct": 1.39,
-        "change_7d_pct": -22.88,
-        "change_30d_pct": -38.97
+        "change_7d_pct": -21.09,
+        "change_30d_pct": -37.04
       },
       "indicators": {
-        "trend": "DOWNTREND",
-        "momentum": "STRONG",
+        "trend": "UPTREND",
+        "momentum": "WEAK",
         "volatility": "NORMAL"
       },
       "valuation": {
         "verdict": "Constructive long-term setup",
         "band": "undervalued",
         "summary_line": "Undervalued - Strong growth profile - Elevated regulatory risk.",
-        "score": 63.1
+        "score": 63.0
       },
-      "updated_at": "2026-12-06T22:24:07.670641+00:00",
+      "updated_at": "2026-12-08T04:08:10.250838+00:00",
       "source": {
         "short_term": "live"
       }
@@ -37,23 +37,23 @@
       "market_type": "crypto",
       "details_page": "eth.html",
       "price": {
-        "current_usd": 1437.0,
+        "current_usd": 1439.0,
         "change_24h_pct": 1.37,
-        "change_7d_pct": -13.19,
-        "change_30d_pct": -35.76
+        "change_7d_pct": -13.43,
+        "change_30d_pct": -32.28
       },
       "indicators": {
-        "trend": "DOWNTREND",
-        "momentum": "STRONG",
+        "trend": "UPTREND",
+        "momentum": "WEAK",
         "volatility": "NORMAL"
       },
       "valuation": {
         "verdict": "Constructive long-term setup",
         "band": "undervalued",
         "summary_line": "Undervalued - Strong growth profile - Elevated regulatory risk.",
-        "score": 70.5
+        "score": 68.5
       },
-      "updated_at": "2026-12-06T22:24:07.671385+00:00",
+      "updated_at": "2026-12-08T04:08:10.251501+00:00",
       "source": {
         "short_term": "live"
       }
@@ -81,7 +81,7 @@
         "summary_line": "Undervalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 82.9
       },
-      "updated_at": "2026-12-06T22:24:07.671736+00:00",
+      "updated_at": "2026-12-08T04:08:10.251817+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -109,7 +109,7 @@
         "summary_line": "Overvalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 22.9
       },
-      "updated_at": "2026-12-06T22:24:07.672054+00:00",
+      "updated_at": "2026-12-08T04:08:10.252070+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -137,7 +137,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-06T22:24:07.672362+00:00",
+      "updated_at": "2026-12-08T04:08:10.252313+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -165,7 +165,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-06T22:24:07.672656+00:00",
+      "updated_at": "2026-12-08T04:08:10.252556+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -193,7 +193,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-06T22:24:07.672940+00:00",
+      "updated_at": "2026-12-08T04:08:10.252784+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -201,72 +201,72 @@
   ],
   "overview_news": [
     {
-      "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
-      "url": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
-      "published_at": "Sun, 06 Dec 2026 19:30:00 +0000",
+      "title": "Ethereum Foundation warns Tornado Cash users to withdraw funds, but $400 million remains",
+      "url": "https://www.coindesk.com/tech/2026/12/08/ethereum-foundation-warns-tornado-cash-users-to-withdraw-funds-but-usd400-million-remains",
+      "published_at": "Tue, 08 Dec 2026 04:02:52 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
-      "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
-      "published_at": "Sun, 06 Dec 2026 16:31:23 +0000",
+      "title": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
+      "url": "https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets",
+      "published_at": "Tue, 08 Dec 2026 01:27:08 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Bitcoin rebounds as OpenAI, Anthropic downplay encryption threat",
-      "url": "https://www.coindesk.com/markets/2026/12/05/bitcoin-rebounds-to-usd44-600-as-openai-anthropic-downplay-encryption-threat",
-      "published_at": "Sat, 05 Dec 2026 17:56:00 +0000",
+      "title": "U.S. Senate advances new SEC, CFTC commissioners to final confirmation vote",
+      "url": "https://www.coindesk.com/policy/2026/12/07/u-s-senate-confirms-new-sec-cftc-commissioners-including-one-democrat-each",
+      "published_at": "Mon, 07 Dec 2026 23:21:40 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
-      "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
-      "published_at": "Sat, 05 Dec 2026 16:10:48 +0000",
+      "title": "Too early for Supreme Court intervention, Kalshi says, citing CFTC rulemakings",
+      "url": "https://www.coindesk.com/policy/2026/12/07/too-early-for-supreme-court-intervention-kalshi-says-citing-cftc-rulemakings",
+      "published_at": "Mon, 07 Dec 2026 19:09:10 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
-      "url": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
-      "published_at": "Sat, 05 Dec 2026 14:28:51 +0000",
+      "title": "Crypto M&A in 2027 will be a race for scale as Wall Street joins the hunt",
+      "url": "https://www.coindesk.com/business/2026/11/24/crypto-m-and-a-in-2027-will-be-a-race-for-scale-as-wall-street-joins-the-hunt",
+      "published_at": "Mon, 07 Dec 2026 18:54:56 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Stablecoin demand lowers U.S. Treasury yields and lifts the dollar: BIS paper",
-      "url": "https://www.coindesk.com/business/2026/12/03/stablecoin-demand-lowers-u-s-treasury-yields-and-lifts-the-dollar-bis-paper",
-      "published_at": "Sat, 05 Dec 2026 13:00:00 +0000",
+      "title": "Quantum-safe bitcoin payments now cost about $1, down from as much as $200",
+      "url": "https://www.coindesk.com/tech/2026/12/07/quantum-safe-bitcoin-payments-now-cost-about-usd1-down-from-as-much-as-usd200",
+      "published_at": "Mon, 07 Dec 2026 18:23:11 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
-      "url": "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto",
-      "published_at": "Sat, 05 Dec 2026 09:00:00 +0000",
+      "title": "NYSE owner ICE turns to Circle\u2019s USDC for futures collateral as Wall Street embraces longer hours",
+      "url": "https://www.coindesk.com/markets/2026/12/07/nyse-owner-ice-turns-to-circle-s-usdc-for-futures-collateral-as-wall-street-embraces-longer-hours",
+      "published_at": "Mon, 07 Dec 2026 17:02:30 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
-      "url": "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
-      "published_at": "Sat, 05 Dec 2026 02:11:09 +0000",
+      "title": "Bitcoin selloff triggers biggest liquidations since 2021 as losses hit records",
+      "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-selloff-triggers-biggest-liquidations-since-2021-as-losses-hit-records",
+      "published_at": "Mon, 07 Dec 2026 16:47:27 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
-      "url": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
-      "published_at": "Sat, 05 Dec 2026 01:33:03 +0000",
+      "title": "From Wall Street's trading floors to collateral: 3 tokenization trends for 2027",
+      "url": "https://www.coindesk.com/business/2026/12/07/from-wall-street-s-trading-floors-to-collateral-3-tokenization-trends-for-2027",
+      "published_at": "Mon, 07 Dec 2026 16:37:24 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
-      "url": "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings",
-      "published_at": "Fri, 04 Dec 2026 23:59:34 +0000",
+      "title": "Chainalysis acquires AI-agent crypto payments startup Gen Labs in $100 million deal",
+      "url": "https://www.coindesk.com/business/2026/12/07/chainalysis-acquires-ai-agent-crypto-payments-startup-gen-labs-in-usd100-million-deal",
+      "published_at": "Mon, 07 Dec 2026 16:32:51 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     }
