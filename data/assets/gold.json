@@ -4,7 +4,7 @@
   "symbol": "GC=F",
   "market_type": "traditional",
   "details_page": "asset.html?asset=gold",
-  "updated_at": "2026-12-11T07:36:05.221763+00:00",
+  "updated_at": "2026-12-12T07:32:23.248751+00:00",
   "about": {
     "what_it_is": "GC=F tracks front-month COMEX gold futures pricing.",
     "what_it_represents": "It represents market expectations for gold as a store-of-value and macro hedge.",
@@ -13,7 +13,7 @@
   },
   "source": {
     "short_term": "unavailable",
-    "news_generated_at": "2026-12-11 07:34 UTC"
+    "news_generated_at": "2026-12-12 07:31 UTC"
   },
   "price": {
     "current_usd": null,
@@ -40,6 +40,13 @@
       "url": "https://www.coindesk.com/markets/2026/12/11/goldman-pulls-the-plug-on-its-bitcoin-income-etf-before-it-ever-launches",
       "published_at": "Fri, 11 Dec 2026 06:06:46 +0000",
       "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
+      "url": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "published_at": "Fri, 11 Dec 2026 17:05:44 +0000",
+      "source": "Cointelegraph",
       "fetch_source": "live"
     }
   ]

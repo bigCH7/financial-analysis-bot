@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T07:36:05.222360+00:00",
-  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2026-12-11 07:27 UTC_",
+  "generated_at": "2026-12-12T07:32:23.249439+00:00",
+  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2026-12-12 07:23 UTC_",
   "assets": [
     {
       "asset": "bitcoin",
@@ -9,10 +9,10 @@
       "market_type": "crypto",
       "details_page": "btc.html",
       "price": {
-        "current_usd": 46705.0,
+        "current_usd": 47590.0,
         "change_24h_pct": 1.39,
-        "change_7d_pct": 2.95,
-        "change_30d_pct": -36.86
+        "change_7d_pct": 10.56,
+        "change_30d_pct": -33.32
       },
       "indicators": {
         "trend": "DOWNTREND",
@@ -23,9 +23,9 @@
         "verdict": "Neutral / fair-value zone",
         "band": "fair",
         "summary_line": "Fair - Strong growth profile - Elevated regulatory risk.",
-        "score": 58.0
+        "score": 56.4
       },
-      "updated_at": "2026-12-11T07:36:05.219538+00:00",
+      "updated_at": "2026-12-12T07:32:23.245283+00:00",
       "source": {
         "short_term": "live"
       }
@@ -37,10 +37,10 @@
       "market_type": "crypto",
       "details_page": "eth.html",
       "price": {
-        "current_usd": 1446.0,
+        "current_usd": 1462.0,
         "change_24h_pct": 1.37,
-        "change_7d_pct": 2.37,
-        "change_30d_pct": -29.67
+        "change_7d_pct": 10.08,
+        "change_30d_pct": -27.51
       },
       "indicators": {
         "trend": "DOWNTREND",
@@ -48,12 +48,12 @@
         "volatility": "NORMAL"
       },
       "valuation": {
-        "verdict": "Constructive long-term setup",
-        "band": "undervalued",
-        "summary_line": "Undervalued - Strong growth profile - Elevated regulatory risk.",
-        "score": 61.9
+        "verdict": "Neutral / fair-value zone",
+        "band": "fair",
+        "summary_line": "Fair - Strong growth profile - Elevated regulatory risk.",
+        "score": 59.3
       },
-      "updated_at": "2026-12-11T07:36:05.220466+00:00",
+      "updated_at": "2026-12-12T07:32:23.246599+00:00",
       "source": {
         "short_term": "live"
       }
@@ -81,7 +81,7 @@
         "summary_line": "Undervalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 82.9
       },
-      "updated_at": "2026-12-11T07:36:05.220811+00:00",
+      "updated_at": "2026-12-12T07:32:23.247101+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -109,7 +109,7 @@
         "summary_line": "Overvalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 22.9
       },
-      "updated_at": "2026-12-11T07:36:05.221149+00:00",
+      "updated_at": "2026-12-12T07:32:23.247977+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -137,7 +137,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-11T07:36:05.221467+00:00",
+      "updated_at": "2026-12-12T07:32:23.248368+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -165,7 +165,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-11T07:36:05.221763+00:00",
+      "updated_at": "2026-12-12T07:32:23.248751+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -193,7 +193,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-11T07:36:05.222050+00:00",
+      "updated_at": "2026-12-12T07:32:23.249108+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -201,72 +201,72 @@
   ],
   "overview_news": [
     {
+      "title": "After AI ate the seed funding, crypto venture faces 2027 reckoning",
+      "url": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
+      "published_at": "Fri, 11 Dec 2026 23:38:01 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027",
+      "url": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027",
+      "published_at": "Fri, 11 Dec 2026 19:29:53 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "Kraken owner Payward offered to buy FalconX for around $2 billion last year",
+      "url": "https://www.coindesk.com/business/2026/12/07/kraken-owner-payward-offered-to-buy-falconx-for-around-usd2-billion-last-year",
+      "published_at": "Fri, 11 Dec 2026 16:03:00 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "AI is solving the math that once seemed impossible. What does that mean for Bitcoin in 2027?",
+      "url": "https://www.coindesk.com/tech/2026/12/11/ai-is-solving-the-math-that-once-seemed-impossible-what-does-that-mean-for-bitcoin-in-2027",
+      "published_at": "Fri, 11 Dec 2026 15:54:34 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "Onchain perps are bound for a 2027 boom \u2014 via Wall Street\u2019s rails, and with liquidity risks included",
+      "url": "https://www.coindesk.com/business/2026/12/11/onchain-perps-are-bound-for-a-2027-boom-via-wall-street-s-rails-and-with-liquidity-risks-included",
+      "published_at": "Fri, 11 Dec 2026 15:24:33 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "Reports of bitcoin's death have always been greatly exaggerated",
+      "url": "https://www.coindesk.com/opinion/2026/12/11/reports-of-bitcoin-s-death-have-always-been-greatly-exaggerated",
+      "published_at": "Fri, 11 Dec 2026 14:45:41 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "Bitcoin trades at 33% below its long-term trend, other assets are faring worse",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/11/bitcoin-trades-at-33-below-its-long-term-trend-other-assets-are-faring-worse",
+      "published_at": "Fri, 11 Dec 2026 12:15:38 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "Bitcoin nears record losing streak as quantum computing, AI selloff weigh on crypto",
+      "url": "https://www.coindesk.com/markets/2026/12/11/bitcoin-nears-record-losing-streak-as-quantum-computing-ai-selloff-weigh-on-crypto",
+      "published_at": "Fri, 11 Dec 2026 11:02:33 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "Live updates: Bitcoin remains under pressure as interest rate and cryptography fears grow",
+      "url": "https://www.coindesk.com/markets/2026/12/11/live-news-oil-slides-4-as-bitcoin-trades-around-usd48-000",
+      "published_at": "Fri, 11 Dec 2026 10:27:34 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
       "title": "Zcash\u2019s quantum-resistant payment upgrade goes live on official testnet",
       "url": "https://www.coindesk.com/tech/2026/12/11/zcash-s-quantum-resistant-payment-upgrade-goes-live-on-official-testnet",
       "published_at": "Fri, 11 Dec 2026 06:52:49 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "No one is immune: New Zealand central bank pulls website offline, citing vulnerabilities",
-      "url": "https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities",
-      "published_at": "Fri, 11 Dec 2026 06:42:11 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "Goldman pulls the plug on its Bitcoin income ETF before it ever launches",
-      "url": "https://www.coindesk.com/markets/2026/12/11/goldman-pulls-the-plug-on-its-bitcoin-income-etf-before-it-ever-launches",
-      "published_at": "Fri, 11 Dec 2026 06:06:46 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks",
-      "url": "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks",
-      "published_at": "Fri, 11 Dec 2026 05:50:37 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "Japan's SBI faces $100 million paper loss on XRP treasury firm Evernorth",
-      "url": "https://www.coindesk.com/markets/2026/12/11/japan-s-sbi-faces-usd100-million-paper-loss-on-xrp-treasury-firm-evernorth",
-      "published_at": "Fri, 11 Dec 2026 05:31:40 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "KuCoin calls EU sanctions plan confusing, says it was never heard",
-      "url": "https://www.coindesk.com/policy/2026/12/10/crypto-exchange-kucoin-hits-back-at-proposed-eu-russia-sanctions-slap",
-      "published_at": "Fri, 11 Dec 2026 05:09:14 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins",
-      "url": "https://www.coindesk.com/tech/2026/12/11/bitcoin-users-warned-to-move-funds-from-older-ledger-wallets-after-reports-of-stolen-coins",
-      "published_at": "Fri, 11 Dec 2026 05:08:46 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "Bessent's U.S. financial-stability council boosts AI, sees government itself as top threat",
-      "url": "https://www.coindesk.com/policy/2026/12/10/bessent-s-u-s-financial-stability-council-boosts-ai-sees-government-itself-as-top-threat",
-      "published_at": "Thu, 10 Dec 2026 23:29:41 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "Wave of U.S. rules coming for crypto, prediction markets in 2027, despite legislative gap",
-      "url": "https://www.coindesk.com/policy/2026/12/10/wave-of-u-s-rules-coming-for-crypto-prediction-markets-in-2027-despite-legislative-gap",
-      "published_at": "Thu, 10 Dec 2026 20:05:47 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "Crypto has more blockchains than it can pay for. 2027 might close more of them",
-      "url": "https://www.coindesk.com/tech/2026/12/10/crypto-has-more-blockchains-than-it-can-pay-for-2027-might-close-more-of-them",
-      "published_at": "Thu, 10 Dec 2026 19:55:57 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     }

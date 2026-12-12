@@ -4,7 +4,7 @@
   "symbol": "QQQ",
   "market_type": "traditional",
   "details_page": "asset.html?asset=qqq",
-  "updated_at": "2026-12-11T07:36:05.221149+00:00",
+  "updated_at": "2026-12-12T07:32:23.247977+00:00",
   "about": {
     "what_it_is": "QQQ is an ETF that tracks the Nasdaq-100 Index.",
     "what_it_represents": "It represents large non-financial growth companies, especially technology-heavy exposure.",
@@ -13,7 +13,7 @@
   },
   "source": {
     "short_term": "unavailable",
-    "news_generated_at": "2026-12-11 07:34 UTC"
+    "news_generated_at": "2026-12-12 07:31 UTC"
   },
   "price": {
     "current_usd": null,
@@ -40,20 +40,6 @@
       "url": "https://www.coindesk.com/tokenization/2026/12/10/nyse-picks-clear-street-to-handle-tokenized-stock-trades-in-race-with-nasdaq",
       "published_at": "Thu, 10 Dec 2026 15:20:32 +0000",
       "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "Nasdaq's tokenized stock market gets 2027 launch target with BNY, Kraken parent on board",
-      "url": "https://www.coindesk.com/tokenization/2026/12/10/nasdaq-s-tokenized-stock-market-gets-2027-launch-target-with-bny-kraken-parent-on-board",
-      "published_at": "Thu, 10 Dec 2026 13:55:11 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "Nasdaq steps up tokenization push with plans for 2027 stock trading venue",
-      "url": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "published_at": "Thu, 10 Dec 2026 17:56:41 +0000",
-      "source": "Cointelegraph",
       "fetch_source": "live"
     }
   ]
