@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T05:34:47.978322+00:00",
-  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2026-12-14 05:25 UTC_",
+  "generated_at": "2026-12-15T11:59:19.657378+00:00",
+  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2026-12-15 11:50 UTC_",
   "assets": [
     {
       "asset": "bitcoin",
@@ -9,23 +9,23 @@
       "market_type": "crypto",
       "details_page": "btc.html",
       "price": {
-        "current_usd": 47294.0,
+        "current_usd": 45313.0,
         "change_24h_pct": 1.39,
-        "change_7d_pct": -0.26,
-        "change_30d_pct": -26.24
+        "change_7d_pct": -4.2,
+        "change_30d_pct": -30.61
       },
       "indicators": {
-        "trend": "UPTREND",
+        "trend": "DOWNTREND",
         "momentum": "STRONG",
         "volatility": "NORMAL"
       },
       "valuation": {
         "verdict": "Neutral / fair-value zone",
         "band": "fair",
-        "summary_line": "Fair - Balanced growth profile - Elevated regulatory risk.",
-        "score": 52.7
+        "summary_line": "Fair - Strong growth profile - Elevated regulatory risk.",
+        "score": 59.9
       },
-      "updated_at": "2026-12-14T05:34:47.975910+00:00",
+      "updated_at": "2026-12-15T11:59:19.654621+00:00",
       "source": {
         "short_term": "live"
       }
@@ -37,23 +37,23 @@
       "market_type": "crypto",
       "details_page": "eth.html",
       "price": {
-        "current_usd": 1474.0,
+        "current_usd": 1385.0,
         "change_24h_pct": 1.37,
-        "change_7d_pct": 2.12,
-        "change_30d_pct": -16.64
+        "change_7d_pct": -3.04,
+        "change_30d_pct": -24.49
       },
       "indicators": {
-        "trend": "UPTREND",
-        "momentum": "WEAK",
+        "trend": "DOWNTREND",
+        "momentum": "STRONG",
         "volatility": "NORMAL"
       },
       "valuation": {
-        "verdict": "Neutral / fair-value zone",
-        "band": "fair",
-        "summary_line": "Fair - Strong growth profile - Elevated regulatory risk.",
-        "score": 59.5
+        "verdict": "Constructive long-term setup",
+        "band": "undervalued",
+        "summary_line": "Undervalued - Strong growth profile - Elevated regulatory risk.",
+        "score": 63.7
       },
-      "updated_at": "2026-12-14T05:34:47.976641+00:00",
+      "updated_at": "2026-12-15T11:59:19.655489+00:00",
       "source": {
         "short_term": "live"
       }
@@ -81,7 +81,7 @@
         "summary_line": "Undervalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 82.9
       },
-      "updated_at": "2026-12-14T05:34:47.976974+00:00",
+      "updated_at": "2026-12-15T11:59:19.655857+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -109,7 +109,7 @@
         "summary_line": "Overvalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 22.9
       },
-      "updated_at": "2026-12-14T05:34:47.977220+00:00",
+      "updated_at": "2026-12-15T11:59:19.656188+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -137,7 +137,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-14T05:34:47.977532+00:00",
+      "updated_at": "2026-12-15T11:59:19.656491+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -165,7 +165,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-14T05:34:47.977798+00:00",
+      "updated_at": "2026-12-15T11:59:19.656790+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -193,7 +193,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-14T05:34:47.978053+00:00",
+      "updated_at": "2026-12-15T11:59:19.657092+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -201,72 +201,72 @@
   ],
   "overview_news": [
     {
-      "title": "Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO warns",
-      "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-s-shrincs-quantum-plan-could-actually-shrink-wallet-security-one-crypto-ceo-warns",
-      "published_at": "Mon, 14 Dec 2026 05:16:13 +0000",
+      "title": "Live news: bitcoin rebounds to $45,000 as dollar eyes eighth weekly gain",
+      "url": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain",
+      "published_at": "Tue, 15 Dec 2026 10:46:49 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
-      "url": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
-      "published_at": "Sun, 13 Dec 2026 19:30:00 +0000",
+      "title": "Nvidia gives Amazon nearly a year to pay for AI chips as shares hit new lows",
+      "url": "https://www.coindesk.com/markets/2026/12/15/nvidia-gives-amazon-nearly-a-year-to-pay-for-ai-chips-as-shares-hit-new-lows",
+      "published_at": "Tue, 15 Dec 2026 10:21:44 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
-      "url": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
-      "published_at": "Sun, 13 Dec 2026 17:56:09 +0000",
+      "title": "Quantum computers are prone to errors. Researchers may have a way to fix that.",
+      "url": "https://www.coindesk.com/tech/2026/12/15/quantum-computers-are-noisy-researchers-may-have-a-way-to-fix-that",
+      "published_at": "Tue, 15 Dec 2026 07:53:16 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Bitcoin\u2019s security scare raises a question for Wall Street\u2019s tokenized stocks",
-      "url": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
-      "published_at": "Sun, 13 Dec 2026 17:32:11 +0000",
+      "title": "Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
+      "url": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news",
+      "published_at": "Tue, 15 Dec 2026 04:42:43 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
-      "url": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
-      "published_at": "Sun, 13 Dec 2026 15:31:17 +0000",
+      "title": "Twenty-four U.S. states sue CFTC over prediction markets 'public interest' rule",
+      "url": "https://www.coindesk.com/policy/2026/12/14/twenty-four-u-s-states-sue-cftc-over-prediction-markets-public-interest-rule",
+      "published_at": "Mon, 14 Dec 2026 23:13:16 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Ethereum's 25-day staking wait has flipped from getting in to getting out",
-      "url": "https://www.coindesk.com/tech/2026/12/13/ethereum-s-25-day-staking-wait-has-flipped-from-getting-in-to-getting-out",
-      "published_at": "Sun, 13 Dec 2026 15:29:42 +0000",
+      "title": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
+      "url": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action",
+      "published_at": "Mon, 14 Dec 2026 18:00:00 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
-      "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
-      "published_at": "Sat, 12 Dec 2026 18:55:27 +0000",
+      "title": "Massachusetts' top court re-opens door for state to halt Kalshi sports betting",
+      "url": "https://www.coindesk.com/policy/2026/12/14/massachusetts-top-court-re-opens-door-for-state-to-halt-kalshi-sports-betting",
+      "published_at": "Mon, 14 Dec 2026 16:45:07 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
-      "url": "https://www.coindesk.com/business/2026/12/12/a-bitcoin-miner-scoops-up-usd1-1-million-in-misplaced-btc-after-apparent-transfer-error",
-      "published_at": "Sat, 12 Dec 2026 17:43:48 +0000",
+      "title": "In the age of AI, cryptography cannot stand still",
+      "url": "https://www.coindesk.com/opinion/2026/12/14/in-the-age-of-ai-cryptography-cannot-stand-still",
+      "published_at": "Mon, 14 Dec 2026 16:33:08 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
-      "url": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
-      "published_at": "Sat, 12 Dec 2026 17:16:39 +0000",
+      "title": "Bitcoin has bounced from its lows, but history suggests the recovery could take months",
+      "url": "https://www.coindesk.com/markets/2026/12/10/bitcoin-has-bounced-from-its-lows-but-history-suggests-the-recovery-could-take-months",
+      "published_at": "Mon, 14 Dec 2026 15:09:46 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
-      "url": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
-      "published_at": "Sat, 12 Dec 2026 16:55:48 +0000",
+      "title": "Crypto\u2019s tough IPO market could push more firms to sell in 2027, investment bank Houlihan Lokey says",
+      "url": "https://www.coindesk.com/business/2026/12/14/crypto-s-tough-ipo-market-could-push-more-firms-to-sell-in-2027-houlihan-lokey-says",
+      "published_at": "Mon, 14 Dec 2026 14:00:00 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     }
