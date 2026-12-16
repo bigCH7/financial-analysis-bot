@@ -1,31 +1,31 @@
 # Short-Term Crypto Tactical Brief
 
-_Generated automatically - 2026-12-16 07:24 UTC_
+_Generated automatically - 2026-12-16 22:47 UTC_
 
 ## Bitcoin (BTC)
 
-- **Current price:** $44,134
-- **7D change:** -12.48%
-- **30D change:** -31.94%
+- **Current price:** $44,031
+- **7D change:** -12.68%
+- **30D change:** -32.09%
 - **Trend:** **DOWNTREND**
-- **Momentum:** **WEAK**
+- **Momentum:** **STRONG**
 - **Volatility:** **NORMAL**
 - **Data source:** live
 
 ### Status Pulse (30-Second Context)
 
 - **Tactical regime:** Trend-Following
-- **The vibe:** Mixed tape - wait for confirmation before sizing up.
+- **The vibe:** Persistent sell pressure - avoid fighting momentum.
 
 ### Momentum Engine
 
-- **Speedometer (EMA20/EMA50):** $44,904 / $45,583.
-- **Velocity (ROC 6h / 24h):** -0.60% / +1.03%.
-- **Stamina meter (RSI 14):** 36.8
+- **Speedometer (EMA20/EMA50):** $43,876 / $44,644.
+- **Velocity (ROC 6h / 24h):** +2.86% / -2.22%.
+- **Stamina meter (RSI 14):** 47.4
 
 ### Truth Layer (Order Flow & Volume)
 
-- **CVD proxy:** -861.83%.
+- **CVD proxy:** -861.64%.
 - **Validation:** Volume proxy is broadly aligned with price direction.
 - **Order-book imbalance (OBI):** unavailable.
 - **Depth note:** Order book unavailable.
@@ -38,9 +38,9 @@ _Generated automatically - 2026-12-16 07:24 UTC_
 
 ### Tactical Levels
 
-- **Battle Zone (Support):** $44,134
+- **Battle Zone (Support):** $44,031
 - **Target (Resistance):** $47,614
-- **Stop-loss (ATR proxy):** $43,904
+- **Stop-loss (ATR proxy):** $43,779
 
 ### Final Entry Signal
 
@@ -51,28 +51,28 @@ _Generated automatically - 2026-12-16 07:24 UTC_
 
 ## Ethereum (ETH)
 
-- **Current price:** $1,391
-- **7D change:** -7.88%
-- **30D change:** -23.55%
+- **Current price:** $1,357
+- **7D change:** -10.13%
+- **30D change:** -25.42%
 - **Trend:** **DOWNTREND**
-- **Momentum:** **WEAK**
+- **Momentum:** **STRONG**
 - **Volatility:** **NORMAL**
 - **Data source:** live
 
 ### Status Pulse (30-Second Context)
 
 - **Tactical regime:** Trend-Following
-- **The vibe:** Mixed tape - wait for confirmation before sizing up.
+- **The vibe:** Persistent sell pressure - avoid fighting momentum.
 
 ### Momentum Engine
 
-- **Speedometer (EMA20/EMA50):** $1,396 / $1,410.
-- **Velocity (ROC 6h / 24h):** +0.18% / +1.94%.
-- **Stamina meter (RSI 14):** 50.1
+- **Speedometer (EMA20/EMA50):** $1,358 / $1,382.
+- **Velocity (ROC 6h / 24h):** +3.55% / -3.21%.
+- **Stamina meter (RSI 14):** 42.5
 
 ### Truth Layer (Order Flow & Volume)
 
-- **CVD proxy:** -948.72%.
+- **CVD proxy:** -1107.95%.
 - **Validation:** Volume proxy is broadly aligned with price direction.
 - **Order-book imbalance (OBI):** unavailable.
 - **Depth note:** Order book unavailable.
@@ -85,9 +85,9 @@ _Generated automatically - 2026-12-16 07:24 UTC_
 
 ### Tactical Levels
 
-- **Battle Zone (Support):** $1,379
+- **Battle Zone (Support):** $1,357
 - **Target (Resistance):** $1,469
-- **Stop-loss (ATR proxy):** $1,372
+- **Stop-loss (ATR proxy):** $1,349
 
 ### Final Entry Signal
 

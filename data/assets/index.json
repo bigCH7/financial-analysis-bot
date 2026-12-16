@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T07:25:41.369740+00:00",
-  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2026-12-16 07:16 UTC_",
+  "generated_at": "2026-12-16T22:58:37.419822+00:00",
+  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2026-12-16 22:29 UTC_",
   "assets": [
     {
       "asset": "bitcoin",
@@ -9,23 +9,23 @@
       "market_type": "crypto",
       "details_page": "btc.html",
       "price": {
-        "current_usd": 44134.0,
+        "current_usd": 44031.0,
         "change_24h_pct": 1.39,
-        "change_7d_pct": -12.48,
-        "change_30d_pct": -31.94
+        "change_7d_pct": -12.68,
+        "change_30d_pct": -32.09
       },
       "indicators": {
         "trend": "DOWNTREND",
-        "momentum": "WEAK",
+        "momentum": "STRONG",
         "volatility": "NORMAL"
       },
       "valuation": {
         "verdict": "Neutral / fair-value zone",
         "band": "fair",
         "summary_line": "Fair - Strong growth profile - Elevated regulatory risk.",
-        "score": 59.8
+        "score": 59.9
       },
-      "updated_at": "2026-12-16T07:25:41.366912+00:00",
+      "updated_at": "2026-12-16T22:58:37.418510+00:00",
       "source": {
         "short_term": "live"
       }
@@ -37,23 +37,23 @@
       "market_type": "crypto",
       "details_page": "eth.html",
       "price": {
-        "current_usd": 1391.0,
+        "current_usd": 1357.0,
         "change_24h_pct": 1.37,
-        "change_7d_pct": -7.88,
-        "change_30d_pct": -23.55
+        "change_7d_pct": -10.13,
+        "change_30d_pct": -25.42
       },
       "indicators": {
         "trend": "DOWNTREND",
-        "momentum": "WEAK",
+        "momentum": "STRONG",
         "volatility": "NORMAL"
       },
       "valuation": {
         "verdict": "Constructive long-term setup",
         "band": "undervalued",
         "summary_line": "Undervalued - Strong growth profile - Elevated regulatory risk.",
-        "score": 62.3
+        "score": 63.3
       },
-      "updated_at": "2026-12-16T07:25:41.367815+00:00",
+      "updated_at": "2026-12-16T22:58:37.419080+00:00",
       "source": {
         "short_term": "live"
       }
@@ -81,7 +81,7 @@
         "summary_line": "Undervalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 82.9
       },
-      "updated_at": "2026-12-16T07:25:41.368154+00:00",
+      "updated_at": "2026-12-16T22:58:37.419254+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -109,7 +109,7 @@
         "summary_line": "Overvalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 22.9
       },
-      "updated_at": "2026-12-16T07:25:41.368507+00:00",
+      "updated_at": "2026-12-16T22:58:37.419381+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -137,7 +137,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-16T07:25:41.368817+00:00",
+      "updated_at": "2026-12-16T22:58:37.419496+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -165,7 +165,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-16T07:25:41.369121+00:00",
+      "updated_at": "2026-12-16T22:58:37.419608+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -193,7 +193,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-16T07:25:41.369452+00:00",
+      "updated_at": "2026-12-16T22:58:37.419719+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -201,72 +201,72 @@
   ],
   "overview_news": [
     {
-      "title": "Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks",
-      "url": "https://www.coindesk.com/markets/2026/12/16/strategy-cut-its-bitcoin-floor-price-to-usd16-152-through-strc-buybacks",
-      "published_at": "Wed, 16 Dec 2026 03:20:01 +0000",
+      "title": "Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off",
+      "url": "https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off",
+      "published_at": "Wed, 16 Dec 2026 21:13:58 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action",
-      "url": "https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action",
-      "published_at": "Tue, 15 Dec 2026 21:19:08 +0000",
+      "title": "U.S. Senator Sherrod Brown wins leadership of Senate panel overseeing CFTC",
+      "url": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-sherrod-brown-wins-leadership-of-senate-panel-overseeing-cftc",
+      "published_at": "Wed, 16 Dec 2026 18:50:08 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
-      "url": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
-      "published_at": "Tue, 15 Dec 2026 17:43:48 +0000",
+      "title": "For the first time in three years, bitcoin is falling harder than other coins",
+      "url": "https://www.coindesk.com/markets/2026/12/16/for-the-first-time-in-three-years-bitcoin-is-falling-harder-than-other-coins",
+      "published_at": "Wed, 16 Dec 2026 18:22:25 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "U.S. Senator Warren previews next year, grilling Trump banking chief over World Liberty",
-      "url": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-warren-previews-next-year-grilling-trump-banking-chief-over-world-liberty",
-      "published_at": "Tue, 15 Dec 2026 17:35:46 +0000",
+      "title": "Ukraine raises $7.7 million for war effort with first-ever sale of seized crypto",
+      "url": "https://www.coindesk.com/business/2026/12/16/ukraine-raises-usd7-7-million-for-war-effort-with-first-ever-sale-of-seized-crypto",
+      "published_at": "Wed, 16 Dec 2026 17:53:34 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product",
-      "url": "https://www.coindesk.com/business/2026/12/15/gemini-says-it-may-sell-bitcoin-to-meet-redemptions-on-proposed-usd50-million-retail-yield-product",
-      "published_at": "Tue, 15 Dec 2026 17:03:53 +0000",
+      "title": "2026 in review: War in Iran, AI euphoria, and crypto capitulation",
+      "url": "https://www.coindesk.com/markets/2026/12/16/2026-in-review-war-in-iran-ai-euphoria-and-crypto-capitulation",
+      "published_at": "Wed, 16 Dec 2026 16:01:47 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Saylor's Strategy acknowledges mistakes: 'We did over-issue STRC'",
-      "url": "https://www.coindesk.com/markets/2026/12/15/saylor-s-strategy-acknowledges-mistakes-we-did-over-issue-strc",
-      "published_at": "Tue, 15 Dec 2026 14:55:50 +0000",
+      "title": "Crypto Long & Short:  Pre-IPO perpetuals called Anthropic\u2019s open within 0.2%",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/12/16/crypto-long-and-short-pre-ipo-perpetuals-called-anthropic-s-open-within-0-2",
+      "published_at": "Wed, 16 Dec 2026 16:00:00 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Treasury's financial surveillance dragnet just hit a wall",
-      "url": "https://www.coindesk.com/opinion/2026/12/15/treasury-s-financial-surveillance-dragnet-just-hit-a-wall",
-      "published_at": "Tue, 15 Dec 2026 14:00:00 +0000",
+      "title": "Bitcoin's obituaries are back, and that's a good thing",
+      "url": "https://www.coindesk.com/opinion/2026/12/16/bitcoin-s-obituaries-are-back-and-that-s-a-good-thing",
+      "published_at": "Wed, 16 Dec 2026 14:00:00 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Kraken pulls backing from $345 million SPAC that relied on its crypto industry connections",
-      "url": "https://www.coindesk.com/business/2026/12/15/kraken-pulls-backing-from-usd345-million-spac-that-relied-on-its-crypto-industry-connections",
-      "published_at": "Tue, 15 Dec 2026 13:03:45 +0000",
+      "title": "Turkey makes first known arrests over promotion of crypto prediction markets",
+      "url": "https://www.coindesk.com/business/2026/12/16/turkey-makes-first-known-arrests-over-promotion-of-crypto-prediction-markets",
+      "published_at": "Wed, 16 Dec 2026 13:13:29 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Australia sold half its gold, and that makes bitcoin's future at central banks look shakier",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/15/australia-sold-half-its-gold-and-that-makes-bitcoin-s-future-at-central-banks-look-shakier",
-      "published_at": "Tue, 15 Dec 2026 12:15:00 +0000",
+      "title": "BlackRock expands reach of iShares ETFs with Coinbase's tokenized funds on Base",
+      "url": "https://www.coindesk.com/tokenization/2026/12/16/blackrock-expands-reach-of-ishares-etfs-with-coinbase-s-tokenized-funds-on-base",
+      "published_at": "Wed, 16 Dec 2026 13:00:00 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Live updates: Bitcoin stays under pressure as risk assets continue to sell off",
-      "url": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain",
-      "published_at": "Tue, 15 Dec 2026 10:46:49 +0000",
+      "title": "Ether's slump leaves Tether's USDT as crypto's second-largest token",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/16/ether-s-slump-leaves-tether-s-usdt-as-crypto-s-second-largest-token",
+      "published_at": "Wed, 16 Dec 2026 12:21:44 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     }
