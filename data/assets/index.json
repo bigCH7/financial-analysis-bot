@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T11:59:19.657378+00:00",
-  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2026-12-15 11:50 UTC_",
+  "generated_at": "2026-12-16T07:25:41.369740+00:00",
+  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2026-12-16 07:16 UTC_",
   "assets": [
     {
       "asset": "bitcoin",
@@ -9,23 +9,23 @@
       "market_type": "crypto",
       "details_page": "btc.html",
       "price": {
-        "current_usd": 45313.0,
+        "current_usd": 44134.0,
         "change_24h_pct": 1.39,
-        "change_7d_pct": -4.2,
-        "change_30d_pct": -30.61
+        "change_7d_pct": -12.48,
+        "change_30d_pct": -31.94
       },
       "indicators": {
         "trend": "DOWNTREND",
-        "momentum": "STRONG",
+        "momentum": "WEAK",
         "volatility": "NORMAL"
       },
       "valuation": {
         "verdict": "Neutral / fair-value zone",
         "band": "fair",
         "summary_line": "Fair - Strong growth profile - Elevated regulatory risk.",
-        "score": 59.9
+        "score": 59.8
       },
-      "updated_at": "2026-12-15T11:59:19.654621+00:00",
+      "updated_at": "2026-12-16T07:25:41.366912+00:00",
       "source": {
         "short_term": "live"
       }
@@ -37,23 +37,23 @@
       "market_type": "crypto",
       "details_page": "eth.html",
       "price": {
-        "current_usd": 1385.0,
+        "current_usd": 1391.0,
         "change_24h_pct": 1.37,
-        "change_7d_pct": -3.04,
-        "change_30d_pct": -24.49
+        "change_7d_pct": -7.88,
+        "change_30d_pct": -23.55
       },
       "indicators": {
         "trend": "DOWNTREND",
-        "momentum": "STRONG",
+        "momentum": "WEAK",
         "volatility": "NORMAL"
       },
       "valuation": {
         "verdict": "Constructive long-term setup",
         "band": "undervalued",
         "summary_line": "Undervalued - Strong growth profile - Elevated regulatory risk.",
-        "score": 63.7
+        "score": 62.3
       },
-      "updated_at": "2026-12-15T11:59:19.655489+00:00",
+      "updated_at": "2026-12-16T07:25:41.367815+00:00",
       "source": {
         "short_term": "live"
       }
@@ -81,7 +81,7 @@
         "summary_line": "Undervalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 82.9
       },
-      "updated_at": "2026-12-15T11:59:19.655857+00:00",
+      "updated_at": "2026-12-16T07:25:41.368154+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -109,7 +109,7 @@
         "summary_line": "Overvalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 22.9
       },
-      "updated_at": "2026-12-15T11:59:19.656188+00:00",
+      "updated_at": "2026-12-16T07:25:41.368507+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -137,7 +137,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-15T11:59:19.656491+00:00",
+      "updated_at": "2026-12-16T07:25:41.368817+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -165,7 +165,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-15T11:59:19.656790+00:00",
+      "updated_at": "2026-12-16T07:25:41.369121+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -193,7 +193,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-15T11:59:19.657092+00:00",
+      "updated_at": "2026-12-16T07:25:41.369452+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -201,72 +201,72 @@
   ],
   "overview_news": [
     {
-      "title": "Live news: bitcoin rebounds to $45,000 as dollar eyes eighth weekly gain",
+      "title": "Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks",
+      "url": "https://www.coindesk.com/markets/2026/12/16/strategy-cut-its-bitcoin-floor-price-to-usd16-152-through-strc-buybacks",
+      "published_at": "Wed, 16 Dec 2026 03:20:01 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action",
+      "url": "https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action",
+      "published_at": "Tue, 15 Dec 2026 21:19:08 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
+      "url": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
+      "published_at": "Tue, 15 Dec 2026 17:43:48 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "U.S. Senator Warren previews next year, grilling Trump banking chief over World Liberty",
+      "url": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-warren-previews-next-year-grilling-trump-banking-chief-over-world-liberty",
+      "published_at": "Tue, 15 Dec 2026 17:35:46 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product",
+      "url": "https://www.coindesk.com/business/2026/12/15/gemini-says-it-may-sell-bitcoin-to-meet-redemptions-on-proposed-usd50-million-retail-yield-product",
+      "published_at": "Tue, 15 Dec 2026 17:03:53 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "Saylor's Strategy acknowledges mistakes: 'We did over-issue STRC'",
+      "url": "https://www.coindesk.com/markets/2026/12/15/saylor-s-strategy-acknowledges-mistakes-we-did-over-issue-strc",
+      "published_at": "Tue, 15 Dec 2026 14:55:50 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "Treasury's financial surveillance dragnet just hit a wall",
+      "url": "https://www.coindesk.com/opinion/2026/12/15/treasury-s-financial-surveillance-dragnet-just-hit-a-wall",
+      "published_at": "Tue, 15 Dec 2026 14:00:00 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "Kraken pulls backing from $345 million SPAC that relied on its crypto industry connections",
+      "url": "https://www.coindesk.com/business/2026/12/15/kraken-pulls-backing-from-usd345-million-spac-that-relied-on-its-crypto-industry-connections",
+      "published_at": "Tue, 15 Dec 2026 13:03:45 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "Australia sold half its gold, and that makes bitcoin's future at central banks look shakier",
+      "url": "https://www.coindesk.com/daybook-us/2026/12/15/australia-sold-half-its-gold-and-that-makes-bitcoin-s-future-at-central-banks-look-shakier",
+      "published_at": "Tue, 15 Dec 2026 12:15:00 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "Live updates: Bitcoin stays under pressure as risk assets continue to sell off",
       "url": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain",
       "published_at": "Tue, 15 Dec 2026 10:46:49 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "Nvidia gives Amazon nearly a year to pay for AI chips as shares hit new lows",
-      "url": "https://www.coindesk.com/markets/2026/12/15/nvidia-gives-amazon-nearly-a-year-to-pay-for-ai-chips-as-shares-hit-new-lows",
-      "published_at": "Tue, 15 Dec 2026 10:21:44 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "Quantum computers are prone to errors. Researchers may have a way to fix that.",
-      "url": "https://www.coindesk.com/tech/2026/12/15/quantum-computers-are-noisy-researchers-may-have-a-way-to-fix-that",
-      "published_at": "Tue, 15 Dec 2026 07:53:16 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
-      "url": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news",
-      "published_at": "Tue, 15 Dec 2026 04:42:43 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "Twenty-four U.S. states sue CFTC over prediction markets 'public interest' rule",
-      "url": "https://www.coindesk.com/policy/2026/12/14/twenty-four-u-s-states-sue-cftc-over-prediction-markets-public-interest-rule",
-      "published_at": "Mon, 14 Dec 2026 23:13:16 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
-      "url": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action",
-      "published_at": "Mon, 14 Dec 2026 18:00:00 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "Massachusetts' top court re-opens door for state to halt Kalshi sports betting",
-      "url": "https://www.coindesk.com/policy/2026/12/14/massachusetts-top-court-re-opens-door-for-state-to-halt-kalshi-sports-betting",
-      "published_at": "Mon, 14 Dec 2026 16:45:07 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "In the age of AI, cryptography cannot stand still",
-      "url": "https://www.coindesk.com/opinion/2026/12/14/in-the-age-of-ai-cryptography-cannot-stand-still",
-      "published_at": "Mon, 14 Dec 2026 16:33:08 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "Bitcoin has bounced from its lows, but history suggests the recovery could take months",
-      "url": "https://www.coindesk.com/markets/2026/12/10/bitcoin-has-bounced-from-its-lows-but-history-suggests-the-recovery-could-take-months",
-      "published_at": "Mon, 14 Dec 2026 15:09:46 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "Crypto\u2019s tough IPO market could push more firms to sell in 2027, investment bank Houlihan Lokey says",
-      "url": "https://www.coindesk.com/business/2026/12/14/crypto-s-tough-ipo-market-could-push-more-firms-to-sell-in-2027-houlihan-lokey-says",
-      "published_at": "Mon, 14 Dec 2026 14:00:00 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     }
