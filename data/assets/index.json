@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T19:38:47.878820+00:00",
-  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2026-12-18 19:29 UTC_",
+  "generated_at": "2026-12-19T19:08:44.632971+00:00",
+  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2026-12-19 18:59 UTC_",
   "assets": [
     {
       "asset": "bitcoin",
@@ -9,23 +9,23 @@
       "market_type": "crypto",
       "details_page": "btc.html",
       "price": {
-        "current_usd": 45752.0,
+        "current_usd": 46914.0,
         "change_24h_pct": 1.39,
-        "change_7d_pct": -2.55,
-        "change_30d_pct": -27.37
+        "change_7d_pct": -1.47,
+        "change_30d_pct": -24.24
       },
       "indicators": {
         "trend": "UPTREND",
-        "momentum": "WEAK",
+        "momentum": "STRONG",
         "volatility": "NORMAL"
       },
       "valuation": {
         "verdict": "Neutral / fair-value zone",
         "band": "fair",
         "summary_line": "Fair - Strong growth profile - Elevated regulatory risk.",
-        "score": 57.2
+        "score": 54.7
       },
-      "updated_at": "2026-12-18T19:38:47.876589+00:00",
+      "updated_at": "2026-12-19T19:08:44.630044+00:00",
       "source": {
         "short_term": "live"
       }
@@ -37,23 +37,23 @@
       "market_type": "crypto",
       "details_page": "eth.html",
       "price": {
-        "current_usd": 1502.0,
+        "current_usd": 1547.0,
         "change_24h_pct": 1.37,
-        "change_7d_pct": 3.63,
-        "change_30d_pct": -15.4
+        "change_7d_pct": 6.11,
+        "change_30d_pct": -11.87
       },
       "indicators": {
         "trend": "UPTREND",
-        "momentum": "WEAK",
+        "momentum": "STRONG",
         "volatility": "NORMAL"
       },
       "valuation": {
         "verdict": "Constructive long-term setup",
         "band": "undervalued",
         "summary_line": "Undervalued - Strong growth profile - Elevated regulatory risk.",
-        "score": 64.3
+        "score": 62.7
       },
-      "updated_at": "2026-12-18T19:38:47.877255+00:00",
+      "updated_at": "2026-12-19T19:08:44.630920+00:00",
       "source": {
         "short_term": "live"
       }
@@ -81,7 +81,7 @@
         "summary_line": "Undervalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 82.9
       },
-      "updated_at": "2026-12-18T19:38:47.877590+00:00",
+      "updated_at": "2026-12-19T19:08:44.631411+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -109,7 +109,7 @@
         "summary_line": "Overvalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 22.9
       },
-      "updated_at": "2026-12-18T19:38:47.877852+00:00",
+      "updated_at": "2026-12-19T19:08:44.631747+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -137,7 +137,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-18T19:38:47.878111+00:00",
+      "updated_at": "2026-12-19T19:08:44.632067+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -165,7 +165,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-18T19:38:47.878350+00:00",
+      "updated_at": "2026-12-19T19:08:44.632345+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -193,7 +193,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-18T19:38:47.878571+00:00",
+      "updated_at": "2026-12-19T19:08:44.632657+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -201,7 +201,35 @@
   ],
   "overview_news": [
     {
-      "title": "Bullish, Equiniti get SEC no-action relief to bridge traditional and digital shares",
+      "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+      "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
+      "published_at": "Sat, 19 Dec 2026 15:00:00 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+      "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
+      "published_at": "Sat, 19 Dec 2026 13:00:00 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
+      "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+      "published_at": "Sat, 19 Dec 2026 12:39:00 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
+      "url": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
+      "published_at": "Fri, 18 Dec 2026 23:42:28 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
       "url": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares",
       "published_at": "Fri, 18 Dec 2026 19:09:13 +0000",
       "source": "CoinDesk",
@@ -222,7 +250,7 @@
       "fetch_source": "live"
     },
     {
-      "title": "Live updates: Bitcoin pulls off worst levels as stocks edge higher",
+      "title": "Live updates: Bitcoin pulls off worst levels as stocks move higher",
       "url": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
       "published_at": "Fri, 18 Dec 2026 10:37:46 +0000",
       "source": "CoinDesk",
@@ -239,34 +267,6 @@
       "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
       "url": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
       "published_at": "Fri, 18 Dec 2026 05:30:56 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations",
-      "url": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
-      "published_at": "Thu, 17 Dec 2026 21:47:02 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
-      "url": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
-      "published_at": "Thu, 17 Dec 2026 20:44:33 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "Coinbase\u2019s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
-      "url": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
-      "published_at": "Thu, 17 Dec 2026 18:00:00 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
-      "url": "https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets",
-      "published_at": "Thu, 17 Dec 2026 16:11:38 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     }
