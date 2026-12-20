@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T19:08:44.632971+00:00",
-  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2026-12-19 18:59 UTC_",
+  "generated_at": "2026-12-20T19:32:40.320644+00:00",
+  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2026-12-20 19:03 UTC_",
   "assets": [
     {
       "asset": "bitcoin",
@@ -9,23 +9,23 @@
       "market_type": "crypto",
       "details_page": "btc.html",
       "price": {
-        "current_usd": 46914.0,
+        "current_usd": 46846.0,
         "change_24h_pct": 1.39,
-        "change_7d_pct": -1.47,
-        "change_30d_pct": -24.24
+        "change_7d_pct": -1.54,
+        "change_30d_pct": -20.35
       },
       "indicators": {
         "trend": "UPTREND",
-        "momentum": "STRONG",
+        "momentum": "WEAK",
         "volatility": "NORMAL"
       },
       "valuation": {
         "verdict": "Neutral / fair-value zone",
         "band": "fair",
-        "summary_line": "Fair - Strong growth profile - Elevated regulatory risk.",
-        "score": 54.7
+        "summary_line": "Fair - Balanced growth profile - Elevated regulatory risk.",
+        "score": 51.9
       },
-      "updated_at": "2026-12-19T19:08:44.630044+00:00",
+      "updated_at": "2026-12-20T19:32:40.317996+00:00",
       "source": {
         "short_term": "live"
       }
@@ -37,23 +37,23 @@
       "market_type": "crypto",
       "details_page": "eth.html",
       "price": {
-        "current_usd": 1547.0,
+        "current_usd": 1553.0,
         "change_24h_pct": 1.37,
-        "change_7d_pct": 6.11,
-        "change_30d_pct": -11.87
+        "change_7d_pct": 5.73,
+        "change_30d_pct": -4.09
       },
       "indicators": {
         "trend": "UPTREND",
-        "momentum": "STRONG",
+        "momentum": "WEAK",
         "volatility": "NORMAL"
       },
       "valuation": {
-        "verdict": "Constructive long-term setup",
-        "band": "undervalued",
-        "summary_line": "Undervalued - Strong growth profile - Elevated regulatory risk.",
-        "score": 62.7
+        "verdict": "Neutral / fair-value zone",
+        "band": "fair",
+        "summary_line": "Fair - Strong growth profile - Elevated regulatory risk.",
+        "score": 56.1
       },
-      "updated_at": "2026-12-19T19:08:44.630920+00:00",
+      "updated_at": "2026-12-20T19:32:40.318718+00:00",
       "source": {
         "short_term": "live"
       }
@@ -81,7 +81,7 @@
         "summary_line": "Undervalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 82.9
       },
-      "updated_at": "2026-12-19T19:08:44.631411+00:00",
+      "updated_at": "2026-12-20T19:32:40.319083+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -109,7 +109,7 @@
         "summary_line": "Overvalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 22.9
       },
-      "updated_at": "2026-12-19T19:08:44.631747+00:00",
+      "updated_at": "2026-12-20T19:32:40.319413+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -137,7 +137,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-19T19:08:44.632067+00:00",
+      "updated_at": "2026-12-20T19:32:40.319705+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -165,7 +165,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-19T19:08:44.632345+00:00",
+      "updated_at": "2026-12-20T19:32:40.320026+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -193,7 +193,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-19T19:08:44.632657+00:00",
+      "updated_at": "2026-12-20T19:32:40.320332+00:00",
       "source": {
         "short_term": "unavailable"
       }
