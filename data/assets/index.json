@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T19:32:40.320644+00:00",
-  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2026-12-20 19:03 UTC_",
+  "generated_at": "2026-12-21T22:31:56.612351+00:00",
+  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2026-12-21 22:22 UTC_",
   "assets": [
     {
       "asset": "bitcoin",
@@ -9,23 +9,23 @@
       "market_type": "crypto",
       "details_page": "btc.html",
       "price": {
-        "current_usd": 46846.0,
+        "current_usd": 44955.0,
         "change_24h_pct": 1.39,
-        "change_7d_pct": -1.54,
-        "change_30d_pct": -20.35
+        "change_7d_pct": -1.65,
+        "change_30d_pct": -25.23
       },
       "indicators": {
-        "trend": "UPTREND",
-        "momentum": "WEAK",
+        "trend": "DOWNTREND",
+        "momentum": "STRONG",
         "volatility": "NORMAL"
       },
       "valuation": {
         "verdict": "Neutral / fair-value zone",
         "band": "fair",
-        "summary_line": "Fair - Balanced growth profile - Elevated regulatory risk.",
-        "score": 51.9
+        "summary_line": "Fair - Strong growth profile - Elevated regulatory risk.",
+        "score": 55.4
       },
-      "updated_at": "2026-12-20T19:32:40.317996+00:00",
+      "updated_at": "2026-12-21T22:31:56.609588+00:00",
       "source": {
         "short_term": "live"
       }
@@ -37,23 +37,23 @@
       "market_type": "crypto",
       "details_page": "eth.html",
       "price": {
-        "current_usd": 1553.0,
+        "current_usd": 1483.0,
         "change_24h_pct": 1.37,
-        "change_7d_pct": 5.73,
-        "change_30d_pct": -4.09
+        "change_7d_pct": 7.16,
+        "change_30d_pct": -11.9
       },
       "indicators": {
-        "trend": "UPTREND",
-        "momentum": "WEAK",
+        "trend": "DOWNTREND",
+        "momentum": "STRONG",
         "volatility": "NORMAL"
       },
       "valuation": {
         "verdict": "Neutral / fair-value zone",
         "band": "fair",
         "summary_line": "Fair - Strong growth profile - Elevated regulatory risk.",
-        "score": 56.1
+        "score": 58.5
       },
-      "updated_at": "2026-12-20T19:32:40.318718+00:00",
+      "updated_at": "2026-12-21T22:31:56.610499+00:00",
       "source": {
         "short_term": "live"
       }
@@ -81,7 +81,7 @@
         "summary_line": "Undervalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 82.9
       },
-      "updated_at": "2026-12-20T19:32:40.319083+00:00",
+      "updated_at": "2026-12-21T22:31:56.610870+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -109,7 +109,7 @@
         "summary_line": "Overvalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 22.9
       },
-      "updated_at": "2026-12-20T19:32:40.319413+00:00",
+      "updated_at": "2026-12-21T22:31:56.611162+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -137,7 +137,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-20T19:32:40.319705+00:00",
+      "updated_at": "2026-12-21T22:31:56.611493+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -165,7 +165,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-20T19:32:40.320026+00:00",
+      "updated_at": "2026-12-21T22:31:56.611784+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -193,7 +193,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-20T19:32:40.320332+00:00",
+      "updated_at": "2026-12-21T22:31:56.612072+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -201,72 +201,72 @@
   ],
   "overview_news": [
     {
-      "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
-      "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
-      "published_at": "Sat, 19 Dec 2026 15:00:00 +0000",
+      "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
+      "url": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban",
+      "published_at": "Mon, 21 Dec 2026 20:52:58 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
-      "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
-      "published_at": "Sat, 19 Dec 2026 13:00:00 +0000",
+      "title": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
+      "url": "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets",
+      "published_at": "Mon, 21 Dec 2026 20:34:32 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
-      "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
-      "published_at": "Sat, 19 Dec 2026 12:39:00 +0000",
+      "title": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
+      "url": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
+      "published_at": "Mon, 21 Dec 2026 16:45:59 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
-      "url": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
-      "published_at": "Fri, 18 Dec 2026 23:42:28 +0000",
+      "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
+      "url": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security",
+      "published_at": "Mon, 21 Dec 2026 13:59:30 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
-      "url": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares",
-      "published_at": "Fri, 18 Dec 2026 19:09:13 +0000",
+      "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
+      "url": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
+      "published_at": "Mon, 21 Dec 2026 12:49:28 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
-      "url": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
-      "published_at": "Fri, 18 Dec 2026 19:02:37 +0000",
+      "title": "Coinbase CEO says crypto\u2019s speculative token era is over. Industry leaders largely agree.",
+      "url": "https://www.coindesk.com/markets/2026/12/21/coinbase-ceo-says-crypto-s-speculative-token-era-is-over-industry-leaders-largely-agree",
+      "published_at": "Mon, 21 Dec 2026 12:02:08 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Bitcoin\u2019s year in summary: More pain, less gain",
-      "url": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
-      "published_at": "Fri, 18 Dec 2026 12:22:40 +0000",
+      "title": "Live updates: Bitcoin is heading for its first-ever back-to-back annual loss",
+      "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
+      "published_at": "Mon, 21 Dec 2026 10:02:30 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Live updates: Bitcoin pulls off worst levels as stocks move higher",
-      "url": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
-      "published_at": "Fri, 18 Dec 2026 10:37:46 +0000",
+      "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
+      "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why",
+      "published_at": "Mon, 21 Dec 2026 09:18:10 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
-      "url": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
-      "published_at": "Fri, 18 Dec 2026 07:52:10 +0000",
+      "title": "OpenAI pulls plug on AI experiment after bots get married, raise a \u2018daughter\u2019",
+      "url": "https://www.coindesk.com/tech/2026/12/21/openai-shuts-down-experimental-ai-after-agents-hold-wedding-train-a-daughter",
+      "published_at": "Mon, 21 Dec 2026 08:45:08 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
-      "url": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
-      "published_at": "Fri, 18 Dec 2026 05:30:56 +0000",
+      "title": "Binance says Ukraine is a key market while hedging on 2027 local exchange plans",
+      "url": "https://www.coindesk.com/markets/2026/12/21/binance-says-ukraine-is-a-key-market-while-hedging-on-2027-local-exchange-plans",
+      "published_at": "Mon, 21 Dec 2026 05:56:45 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     }
