@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T22:31:56.612351+00:00",
-  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2026-12-21 22:22 UTC_",
+  "generated_at": "2026-12-22T21:10:04.271325+00:00",
+  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2026-12-22 20:41 UTC_",
   "assets": [
     {
       "asset": "bitcoin",
@@ -9,10 +9,10 @@
       "market_type": "crypto",
       "details_page": "btc.html",
       "price": {
-        "current_usd": 44955.0,
+        "current_usd": 46911.0,
         "change_24h_pct": 1.39,
-        "change_7d_pct": -1.65,
-        "change_30d_pct": -25.23
+        "change_7d_pct": 6.01,
+        "change_30d_pct": -23.31
       },
       "indicators": {
         "trend": "DOWNTREND",
@@ -23,9 +23,9 @@
         "verdict": "Neutral / fair-value zone",
         "band": "fair",
         "summary_line": "Fair - Strong growth profile - Elevated regulatory risk.",
-        "score": 55.4
+        "score": 55.6
       },
-      "updated_at": "2026-12-21T22:31:56.609588+00:00",
+      "updated_at": "2026-12-22T21:10:04.270005+00:00",
       "source": {
         "short_term": "live"
       }
@@ -37,10 +37,10 @@
       "market_type": "crypto",
       "details_page": "eth.html",
       "price": {
-        "current_usd": 1483.0,
+        "current_usd": 1520.0,
         "change_24h_pct": 1.37,
-        "change_7d_pct": 7.16,
-        "change_30d_pct": -11.9
+        "change_7d_pct": 10.23,
+        "change_30d_pct": -11.69
       },
       "indicators": {
         "trend": "DOWNTREND",
@@ -51,9 +51,9 @@
         "verdict": "Neutral / fair-value zone",
         "band": "fair",
         "summary_line": "Fair - Strong growth profile - Elevated regulatory risk.",
-        "score": 58.5
+        "score": 59.3
       },
-      "updated_at": "2026-12-21T22:31:56.610499+00:00",
+      "updated_at": "2026-12-22T21:10:04.270591+00:00",
       "source": {
         "short_term": "live"
       }
@@ -81,7 +81,7 @@
         "summary_line": "Undervalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 82.9
       },
-      "updated_at": "2026-12-21T22:31:56.610870+00:00",
+      "updated_at": "2026-12-22T21:10:04.270765+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -109,7 +109,7 @@
         "summary_line": "Overvalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 22.9
       },
-      "updated_at": "2026-12-21T22:31:56.611162+00:00",
+      "updated_at": "2026-12-22T21:10:04.270887+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -137,7 +137,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-21T22:31:56.611493+00:00",
+      "updated_at": "2026-12-22T21:10:04.271004+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -165,7 +165,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-21T22:31:56.611784+00:00",
+      "updated_at": "2026-12-22T21:10:04.271111+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -193,7 +193,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-21T22:31:56.612072+00:00",
+      "updated_at": "2026-12-22T21:10:04.271219+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -201,72 +201,72 @@
   ],
   "overview_news": [
     {
-      "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
-      "url": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban",
-      "published_at": "Mon, 21 Dec 2026 20:52:58 +0000",
+      "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
+      "url": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting",
+      "published_at": "Tue, 22 Dec 2026 16:39:20 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
-      "url": "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets",
-      "published_at": "Mon, 21 Dec 2026 20:34:32 +0000",
+      "title": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
+      "url": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal",
+      "published_at": "Tue, 22 Dec 2026 16:28:39 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
-      "url": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
-      "published_at": "Mon, 21 Dec 2026 16:45:59 +0000",
+      "title": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
+      "url": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform",
+      "published_at": "Tue, 22 Dec 2026 13:42:49 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
-      "url": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security",
-      "published_at": "Mon, 21 Dec 2026 13:59:30 +0000",
+      "title": "Live updates: Bitcoin steady near $45,000 as tech sector stumbles",
+      "url": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
+      "published_at": "Tue, 22 Dec 2026 12:58:36 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
-      "url": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
-      "published_at": "Mon, 21 Dec 2026 12:49:28 +0000",
+      "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
+      "url": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
+      "published_at": "Tue, 22 Dec 2026 12:23:21 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Coinbase CEO says crypto\u2019s speculative token era is over. Industry leaders largely agree.",
-      "url": "https://www.coindesk.com/markets/2026/12/21/coinbase-ceo-says-crypto-s-speculative-token-era-is-over-industry-leaders-largely-agree",
-      "published_at": "Mon, 21 Dec 2026 12:02:08 +0000",
+      "title": "BitGo wins $100 million in lawsuit against Galaxy Digital",
+      "url": "https://www.coindesk.com/policy/2026/12/22/bitgo-wins-usd100-million-in-lawsuit-against-galaxy-digital",
+      "published_at": "Tue, 22 Dec 2026 11:55:12 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Live updates: Bitcoin is heading for its first-ever back-to-back annual loss",
-      "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
-      "published_at": "Mon, 21 Dec 2026 10:02:30 +0000",
+      "title": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
+      "url": "https://www.coindesk.com/markets/2026/12/22/binance-responds-to-coinbase-s-armstrong-what-looked-like-noise-was-actually-progress-in-technology",
+      "published_at": "Tue, 22 Dec 2026 09:32:09 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
-      "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why",
-      "published_at": "Mon, 21 Dec 2026 09:18:10 +0000",
+      "title": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
+      "url": "https://www.coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak",
+      "published_at": "Tue, 22 Dec 2026 08:10:47 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "OpenAI pulls plug on AI experiment after bots get married, raise a \u2018daughter\u2019",
-      "url": "https://www.coindesk.com/tech/2026/12/21/openai-shuts-down-experimental-ai-after-agents-hold-wedding-train-a-daughter",
-      "published_at": "Mon, 21 Dec 2026 08:45:08 +0000",
+      "title": "Korea's Bitmax rode the bitcoin buying boom. Now its stock jumps 30% as it plans to sell all BTC",
+      "url": "https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc",
+      "published_at": "Tue, 22 Dec 2026 07:55:26 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     },
     {
-      "title": "Binance says Ukraine is a key market while hedging on 2027 local exchange plans",
-      "url": "https://www.coindesk.com/markets/2026/12/21/binance-says-ukraine-is-a-key-market-while-hedging-on-2027-local-exchange-plans",
-      "published_at": "Mon, 21 Dec 2026 05:56:45 +0000",
+      "title": "Speculation isn't dying, it's relocating, crypto execs tell Coinbase CEO Armstrong",
+      "url": "https://www.coindesk.com/markets/2026/12/22/speculation-is-part-of-markets-and-is-maturing-not-dying-crypto-execs-tell-coinbase-s-brian-armstrong",
+      "published_at": "Tue, 22 Dec 2026 06:27:57 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     }
