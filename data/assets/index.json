@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T20:36:00.292922+00:00",
-  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2026-12-23 20:27 UTC_",
+  "generated_at": "2026-12-24T20:36:44.664398+00:00",
+  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2026-12-24 20:27 UTC_",
   "assets": [
     {
       "asset": "bitcoin",
@@ -9,23 +9,23 @@
       "market_type": "crypto",
       "details_page": "btc.html",
       "price": {
-        "current_usd": 47170.0,
+        "current_usd": 48335.0,
         "change_24h_pct": 1.39,
-        "change_7d_pct": 7.21,
-        "change_30d_pct": -22.96
+        "change_7d_pct": 7.95,
+        "change_30d_pct": -19.12
       },
       "indicators": {
         "trend": "UPTREND",
-        "momentum": "WEAK",
+        "momentum": "STRONG",
         "volatility": "NORMAL"
       },
       "valuation": {
         "verdict": "Neutral / fair-value zone",
         "band": "fair",
         "summary_line": "Fair - Strong growth profile - Elevated regulatory risk.",
-        "score": 59.0
+        "score": 58.9
       },
-      "updated_at": "2026-12-23T20:36:00.290580+00:00",
+      "updated_at": "2026-12-24T20:36:44.661734+00:00",
       "source": {
         "short_term": "live"
       }
@@ -37,10 +37,10 @@
       "market_type": "crypto",
       "details_page": "eth.html",
       "price": {
-        "current_usd": 1517.0,
+        "current_usd": 1537.0,
         "change_24h_pct": 1.37,
-        "change_7d_pct": 11.64,
-        "change_30d_pct": -11.23
+        "change_7d_pct": 7.07,
+        "change_30d_pct": -8.4
       },
       "indicators": {
         "trend": "UPTREND",
@@ -51,9 +51,9 @@
         "verdict": "Constructive long-term setup",
         "band": "undervalued",
         "summary_line": "Undervalued - Strong growth profile - Elevated regulatory risk.",
-        "score": 63.7
+        "score": 63.4
       },
-      "updated_at": "2026-12-23T20:36:00.291330+00:00",
+      "updated_at": "2026-12-24T20:36:44.662507+00:00",
       "source": {
         "short_term": "live"
       }
@@ -81,7 +81,7 @@
         "summary_line": "Undervalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 82.9
       },
-      "updated_at": "2026-12-23T20:36:00.291680+00:00",
+      "updated_at": "2026-12-24T20:36:44.662857+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -109,7 +109,7 @@
         "summary_line": "Overvalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 22.9
       },
-      "updated_at": "2026-12-23T20:36:00.291931+00:00",
+      "updated_at": "2026-12-24T20:36:44.663179+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -137,7 +137,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-23T20:36:00.292179+00:00",
+      "updated_at": "2026-12-24T20:36:44.663490+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -165,7 +165,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-23T20:36:00.292423+00:00",
+      "updated_at": "2026-12-24T20:36:44.663791+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -193,13 +193,48 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-23T20:36:00.292666+00:00",
+      "updated_at": "2026-12-24T20:36:44.664094+00:00",
       "source": {
         "short_term": "unavailable"
       }
     }
   ],
   "overview_news": [
+    {
+      "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
+      "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
+      "published_at": "Thu, 24 Dec 2026 13:17:43 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
+      "url": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
+      "published_at": "Thu, 24 Dec 2026 07:41:12 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "Experimental crypto projects are ditching decimals to let miners train AI",
+      "url": "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai",
+      "published_at": "Thu, 24 Dec 2026 06:12:18 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
+      "url": "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees",
+      "published_at": "Thu, 24 Dec 2026 05:59:43 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
+      "url": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid",
+      "published_at": "Thu, 24 Dec 2026 05:28:15 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
     {
       "title": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
       "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data",
@@ -232,41 +267,6 @@
       "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
       "url": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
       "published_at": "Wed, 23 Dec 2026 06:02:31 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
-      "url": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
-      "published_at": "Wed, 23 Dec 2026 05:21:39 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
-      "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
-      "published_at": "Tue, 22 Dec 2026 22:04:29 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
-      "url": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting",
-      "published_at": "Tue, 22 Dec 2026 16:39:20 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
-      "url": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal",
-      "published_at": "Tue, 22 Dec 2026 16:28:39 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
-      "url": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform",
-      "published_at": "Tue, 22 Dec 2026 13:42:49 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     }
