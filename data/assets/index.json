@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T20:33:26.203245+00:00",
-  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2026-12-25 20:24 UTC_",
+  "generated_at": "2026-12-26T19:25:52.466958+00:00",
+  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2026-12-26 19:16 UTC_",
   "assets": [
     {
       "asset": "bitcoin",
@@ -9,10 +9,10 @@
       "market_type": "crypto",
       "details_page": "btc.html",
       "price": {
-        "current_usd": 49311.0,
+        "current_usd": 49443.0,
         "change_24h_pct": 1.39,
-        "change_7d_pct": 7.87,
-        "change_30d_pct": -18.32
+        "change_7d_pct": 5.1,
+        "change_30d_pct": -18.29
       },
       "indicators": {
         "trend": "UPTREND",
@@ -22,10 +22,10 @@
       "valuation": {
         "verdict": "Neutral / fair-value zone",
         "band": "fair",
-        "summary_line": "Fair - Strong growth profile - Elevated regulatory risk.",
-        "score": 57.2
+        "summary_line": "Fair - Balanced growth profile - Elevated regulatory risk.",
+        "score": 52.6
       },
-      "updated_at": "2026-12-25T20:33:26.200554+00:00",
+      "updated_at": "2026-12-26T19:25:52.462522+00:00",
       "source": {
         "short_term": "live"
       }
@@ -37,10 +37,10 @@
       "market_type": "crypto",
       "details_page": "eth.html",
       "price": {
-        "current_usd": 1574.0,
+        "current_usd": 1579.0,
         "change_24h_pct": 1.37,
-        "change_7d_pct": 3.89,
-        "change_30d_pct": -6.91
+        "change_7d_pct": 1.03,
+        "change_30d_pct": -6.43
       },
       "indicators": {
         "trend": "UPTREND",
@@ -50,10 +50,10 @@
       "valuation": {
         "verdict": "Neutral / fair-value zone",
         "band": "fair",
-        "summary_line": "Fair - Strong growth profile - Elevated regulatory risk.",
-        "score": 59.7
+        "summary_line": "Fair - Balanced growth profile - Elevated regulatory risk.",
+        "score": 54.8
       },
-      "updated_at": "2026-12-25T20:33:26.201416+00:00",
+      "updated_at": "2026-12-26T19:25:52.463929+00:00",
       "source": {
         "short_term": "live"
       }
@@ -81,7 +81,7 @@
         "summary_line": "Undervalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 82.9
       },
-      "updated_at": "2026-12-25T20:33:26.201763+00:00",
+      "updated_at": "2026-12-26T19:25:52.464460+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -109,7 +109,7 @@
         "summary_line": "Overvalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 22.9
       },
-      "updated_at": "2026-12-25T20:33:26.202081+00:00",
+      "updated_at": "2026-12-26T19:25:52.464815+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -137,7 +137,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-25T20:33:26.202382+00:00",
+      "updated_at": "2026-12-26T19:25:52.465256+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -165,7 +165,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-25T20:33:26.202659+00:00",
+      "updated_at": "2026-12-26T19:25:52.465772+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -193,13 +193,34 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-25T20:33:26.202964+00:00",
+      "updated_at": "2026-12-26T19:25:52.466596+00:00",
       "source": {
         "short_term": "unavailable"
       }
     }
   ],
   "overview_news": [
+    {
+      "title": "Bitcoin\u2019s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+      "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
+      "published_at": "Sat, 26 Dec 2026 17:30:00 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
+      "url": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
+      "published_at": "Sat, 26 Dec 2026 12:30:00 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "Japan\u2019s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+      "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life",
+      "published_at": "Sat, 26 Dec 2026 02:00:00 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
     {
       "title": "Inside Venice, bitcoin pioneer Erik Voorhees\u2019 $1 billion private AI company",
       "url": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
@@ -246,27 +267,6 @@
       "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
       "url": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
       "published_at": "Fri, 25 Dec 2026 09:37:58 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "China moves to ban building, selling and even storing bitcoin mining machines",
-      "url": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines",
-      "published_at": "Fri, 25 Dec 2026 06:45:19 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "Bitcoin jumps above $50,000 in Christmas trading as risk aversion eases",
-      "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce",
-      "published_at": "Fri, 25 Dec 2026 06:12:21 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
-      "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000",
-      "published_at": "Thu, 24 Dec 2026 13:17:43 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     }
