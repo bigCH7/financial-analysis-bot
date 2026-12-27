@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T19:25:52.466958+00:00",
-  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2026-12-26 19:16 UTC_",
+  "generated_at": "2026-12-27T19:35:38.247233+00:00",
+  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2026-12-27 19:26 UTC_",
   "assets": [
     {
       "asset": "bitcoin",
@@ -9,10 +9,10 @@
       "market_type": "crypto",
       "details_page": "btc.html",
       "price": {
-        "current_usd": 49443.0,
+        "current_usd": 50215.0,
         "change_24h_pct": 1.39,
-        "change_7d_pct": 5.1,
-        "change_30d_pct": -18.29
+        "change_7d_pct": 8.18,
+        "change_30d_pct": -16.13
       },
       "indicators": {
         "trend": "UPTREND",
@@ -23,9 +23,9 @@
         "verdict": "Neutral / fair-value zone",
         "band": "fair",
         "summary_line": "Fair - Balanced growth profile - Elevated regulatory risk.",
-        "score": 52.6
+        "score": 51.4
       },
-      "updated_at": "2026-12-26T19:25:52.462522+00:00",
+      "updated_at": "2026-12-27T19:35:38.244411+00:00",
       "source": {
         "short_term": "live"
       }
@@ -37,10 +37,10 @@
       "market_type": "crypto",
       "details_page": "eth.html",
       "price": {
-        "current_usd": 1579.0,
+        "current_usd": 1610.0,
         "change_24h_pct": 1.37,
-        "change_7d_pct": 1.03,
-        "change_30d_pct": -6.43
+        "change_7d_pct": 4.49,
+        "change_30d_pct": -3.09
       },
       "indicators": {
         "trend": "UPTREND",
@@ -51,9 +51,9 @@
         "verdict": "Neutral / fair-value zone",
         "band": "fair",
         "summary_line": "Fair - Balanced growth profile - Elevated regulatory risk.",
-        "score": 54.8
+        "score": 52.7
       },
-      "updated_at": "2026-12-26T19:25:52.463929+00:00",
+      "updated_at": "2026-12-27T19:35:38.245312+00:00",
       "source": {
         "short_term": "live"
       }
@@ -81,7 +81,7 @@
         "summary_line": "Undervalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 82.9
       },
-      "updated_at": "2026-12-26T19:25:52.464460+00:00",
+      "updated_at": "2026-12-27T19:35:38.245683+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -109,7 +109,7 @@
         "summary_line": "Overvalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 22.9
       },
-      "updated_at": "2026-12-26T19:25:52.464815+00:00",
+      "updated_at": "2026-12-27T19:35:38.245988+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -137,7 +137,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-26T19:25:52.465256+00:00",
+      "updated_at": "2026-12-27T19:35:38.246325+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -165,7 +165,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-26T19:25:52.465772+00:00",
+      "updated_at": "2026-12-27T19:35:38.246621+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -193,13 +193,20 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-26T19:25:52.466596+00:00",
+      "updated_at": "2026-12-27T19:35:38.246915+00:00",
       "source": {
         "short_term": "unavailable"
       }
     }
   ],
   "overview_news": [
+    {
+      "title": "How to talk to journalists: State of Crypto",
+      "url": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
+      "published_at": "Sun, 27 Dec 2026 19:30:00 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
     {
       "title": "Bitcoin\u2019s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
       "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
@@ -260,13 +267,6 @@
       "title": "Ripple brings forward XRP\u2019s quantum security upgrade with March 2027 vote target",
       "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
       "published_at": "Fri, 25 Dec 2026 11:30:00 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
-      "url": "https://www.coindesk.com/policy/2026/12/24/cardano-asks-ada-voters-to-update-its-constitution-ahead-of-a-major-upgrade",
-      "published_at": "Fri, 25 Dec 2026 09:37:58 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     }
