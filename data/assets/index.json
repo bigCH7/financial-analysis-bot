@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T00:13:19.939126+00:00",
-  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2026-12-29 00:04 UTC_",
+  "generated_at": "2026-12-29T21:53:19.488000+00:00",
+  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2026-12-29 21:44 UTC_",
   "assets": [
     {
       "asset": "bitcoin",
@@ -9,10 +9,10 @@
       "market_type": "crypto",
       "details_page": "btc.html",
       "price": {
-        "current_usd": 48919.0,
+        "current_usd": 47995.0,
         "change_24h_pct": 1.39,
-        "change_7d_pct": 8.72,
-        "change_30d_pct": -17.55
+        "change_7d_pct": -0.06,
+        "change_30d_pct": -19.96
       },
       "indicators": {
         "trend": "DOWNTREND",
@@ -23,9 +23,9 @@
         "verdict": "Neutral / fair-value zone",
         "band": "fair",
         "summary_line": "Fair - Strong growth profile - Elevated regulatory risk.",
-        "score": 55.0
+        "score": 54.2
       },
-      "updated_at": "2026-12-29T00:13:19.934818+00:00",
+      "updated_at": "2026-12-29T21:53:19.485455+00:00",
       "source": {
         "short_term": "live"
       }
@@ -37,10 +37,10 @@
       "market_type": "crypto",
       "details_page": "eth.html",
       "price": {
-        "current_usd": 1570.0,
+        "current_usd": 1537.0,
         "change_24h_pct": 1.37,
-        "change_7d_pct": 5.66,
-        "change_30d_pct": -4.64
+        "change_7d_pct": -0.59,
+        "change_30d_pct": -7.12
       },
       "indicators": {
         "trend": "DOWNTREND",
@@ -51,9 +51,9 @@
         "verdict": "Neutral / fair-value zone",
         "band": "fair",
         "summary_line": "Fair - Strong growth profile - Elevated regulatory risk.",
-        "score": 56.8
+        "score": 55.8
       },
-      "updated_at": "2026-12-29T00:13:19.936167+00:00",
+      "updated_at": "2026-12-29T21:53:19.486311+00:00",
       "source": {
         "short_term": "live"
       }
@@ -81,7 +81,7 @@
         "summary_line": "Undervalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 82.9
       },
-      "updated_at": "2026-12-29T00:13:19.936710+00:00",
+      "updated_at": "2026-12-29T21:53:19.486654+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -109,7 +109,7 @@
         "summary_line": "Overvalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 22.9
       },
-      "updated_at": "2026-12-29T00:13:19.937250+00:00",
+      "updated_at": "2026-12-29T21:53:19.486925+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -137,7 +137,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-29T00:13:19.937833+00:00",
+      "updated_at": "2026-12-29T21:53:19.487214+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -165,7 +165,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-29T00:13:19.938372+00:00",
+      "updated_at": "2026-12-29T21:53:19.487481+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -193,13 +193,69 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-29T00:13:19.938767+00:00",
+      "updated_at": "2026-12-29T21:53:19.487752+00:00",
       "source": {
         "short_term": "unavailable"
       }
     }
   ],
   "overview_news": [
+    {
+      "title": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
+      "url": "https://www.coindesk.com/policy/2026/12/29/judge-blocks-u-s-approval-of-single-stock-bets-on-kalshi-coinbase-and-bitnomial",
+      "published_at": "Tue, 29 Dec 2026 19:11:41 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
+      "url": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers",
+      "published_at": "Tue, 29 Dec 2026 15:36:05 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
+      "url": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve",
+      "published_at": "Tue, 29 Dec 2026 12:58:52 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
+      "url": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
+      "published_at": "Tue, 29 Dec 2026 11:15:28 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
+      "url": "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins",
+      "published_at": "Tue, 29 Dec 2026 07:05:23 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "U.S. 10-year yield could log its first year-end above 5% since 2001",
+      "url": "https://www.coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001",
+      "published_at": "Tue, 29 Dec 2026 06:55:28 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
+      "url": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
+      "published_at": "Tue, 29 Dec 2026 05:10:02 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
+      "url": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft",
+      "published_at": "Tue, 29 Dec 2026 04:52:00 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
     {
       "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
       "url": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
@@ -211,62 +267,6 @@
       "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
       "url": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
       "published_at": "Mon, 28 Dec 2026 10:20:49 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
-      "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity",
-      "published_at": "Mon, 28 Dec 2026 08:35:30 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
-      "url": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop",
-      "published_at": "Mon, 28 Dec 2026 07:54:30 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought",
-      "url": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought",
-      "published_at": "Mon, 28 Dec 2026 07:07:51 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
-      "url": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem",
-      "published_at": "Mon, 28 Dec 2026 05:31:28 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
-      "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
-      "published_at": "Mon, 28 Dec 2026 05:08:50 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
-      "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
-      "published_at": "Mon, 28 Dec 2026 04:04:25 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "How to talk to journalists: State of Crypto",
-      "url": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
-      "published_at": "Sun, 27 Dec 2026 19:30:00 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "Bitcoin\u2019s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
-      "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
-      "published_at": "Sat, 26 Dec 2026 17:30:00 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     }

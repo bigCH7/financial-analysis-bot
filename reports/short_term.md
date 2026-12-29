@@ -1,12 +1,12 @@
 # Short-Term Crypto Tactical Brief
 
-_Generated automatically - 2026-12-29 00:11 UTC_
+_Generated automatically - 2026-12-29 21:51 UTC_
 
 ## Bitcoin (BTC)
 
-- **Current price:** $48,919
-- **7D change:** 8.72%
-- **30D change:** -17.55%
+- **Current price:** $47,995
+- **7D change:** -0.06%
+- **30D change:** -19.96%
 - **Trend:** **DOWNTREND**
 - **Momentum:** **WEAK**
 - **Volatility:** **NORMAL**
@@ -19,14 +19,14 @@ _Generated automatically - 2026-12-29 00:11 UTC_
 
 ### Momentum Engine
 
-- **Speedometer (EMA20/EMA50):** $48,641 / $48,924.
-- **Velocity (ROC 6h / 24h):** +0.65% / -0.69%.
-- **Stamina meter (RSI 14):** 69.8
+- **Speedometer (EMA20/EMA50):** $48,279 / $48,577.
+- **Velocity (ROC 6h / 24h):** -0.51% / -1.26%.
+- **Stamina meter (RSI 14):** 34.7
 
 ### Truth Layer (Order Flow & Volume)
 
-- **CVD proxy:** -1154.93%.
-- **Fakeout warning:** Price is rising but CVD proxy is not confirming (low-liquidity pump risk).
+- **CVD proxy:** -816.77%.
+- **Validation:** Volume proxy is broadly aligned with price direction.
 - **Order-book imbalance (OBI):** unavailable.
 - **Depth note:** Order book unavailable.
 
@@ -40,20 +40,20 @@ _Generated automatically - 2026-12-29 00:11 UTC_
 
 - **Battle Zone (Support):** $47,005
 - **Target (Resistance):** $49,861
-- **Stop-loss (ATR proxy):** $46,860
+- **Stop-loss (ATR proxy):** $46,871
 
 ### Final Entry Signal
 
-- **Action:** Fakeout warning
+- **Action:** Neutral / wait
 - **Validation chain:** Trend -> CVD -> Order Book -> Leverage trap.
 
 ---
 
 ## Ethereum (ETH)
 
-- **Current price:** $1,570
-- **7D change:** 5.66%
-- **30D change:** -4.64%
+- **Current price:** $1,537
+- **7D change:** -0.59%
+- **30D change:** -7.12%
 - **Trend:** **DOWNTREND**
 - **Momentum:** **WEAK**
 - **Volatility:** **NORMAL**
@@ -66,14 +66,14 @@ _Generated automatically - 2026-12-29 00:11 UTC_
 
 ### Momentum Engine
 
-- **Speedometer (EMA20/EMA50):** $1,555 / $1,563.
-- **Velocity (ROC 6h / 24h):** +1.93% / -0.38%.
-- **Stamina meter (RSI 14):** 74.1
+- **Speedometer (EMA20/EMA50):** $1,546 / $1,555.
+- **Velocity (ROC 6h / 24h):** -0.44% / -1.14%.
+- **Stamina meter (RSI 14):** 31.6
 
 ### Truth Layer (Order Flow & Volume)
 
-- **CVD proxy:** -862.02%.
-- **Fakeout warning:** Price is rising but CVD proxy is not confirming (low-liquidity pump risk).
+- **CVD proxy:** -773.73%.
+- **Validation:** Volume proxy is broadly aligned with price direction.
 - **Order-book imbalance (OBI):** unavailable.
 - **Depth note:** Order book unavailable.
 
@@ -91,7 +91,7 @@ _Generated automatically - 2026-12-29 00:11 UTC_
 
 ### Final Entry Signal
 
-- **Action:** Fakeout warning
+- **Action:** Neutral / wait
 - **Validation chain:** Trend -> CVD -> Order Book -> Leverage trap.
 
 ---
