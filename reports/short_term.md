@@ -1,32 +1,32 @@
 # Short-Term Crypto Tactical Brief
 
-_Generated automatically - 2026-12-29 21:51 UTC_
+_Generated automatically - 2026-12-30 23:55 UTC_
 
 ## Bitcoin (BTC)
 
-- **Current price:** $47,995
-- **7D change:** -0.06%
-- **30D change:** -19.96%
-- **Trend:** **DOWNTREND**
-- **Momentum:** **WEAK**
+- **Current price:** $49,867
+- **7D change:** 6.09%
+- **30D change:** -16.26%
+- **Trend:** **UPTREND**
+- **Momentum:** **STRONG**
 - **Volatility:** **NORMAL**
 - **Data source:** live
 
 ### Status Pulse (30-Second Context)
 
 - **Tactical regime:** Trend-Following
-- **The vibe:** Persistent sell pressure - avoid fighting momentum.
+- **The vibe:** Aggressive buying detected - trend is currently being respected.
 
 ### Momentum Engine
 
-- **Speedometer (EMA20/EMA50):** $48,279 / $48,577.
-- **Velocity (ROC 6h / 24h):** -0.51% / -1.26%.
-- **Stamina meter (RSI 14):** 34.7
+- **Speedometer (EMA20/EMA50):** $48,737 / $48,611.
+- **Velocity (ROC 6h / 24h):** +3.09% / +3.80%.
+- **Stamina meter (RSI 14):** 68.1
 
 ### Truth Layer (Order Flow & Volume)
 
-- **CVD proxy:** -816.77%.
-- **Validation:** Volume proxy is broadly aligned with price direction.
+- **CVD proxy:** -824.03%.
+- **Fakeout warning:** Price is rising but CVD proxy is not confirming (low-liquidity pump risk).
 - **Order-book imbalance (OBI):** unavailable.
 - **Depth note:** Order book unavailable.
 
@@ -38,42 +38,42 @@ _Generated automatically - 2026-12-29 21:51 UTC_
 
 ### Tactical Levels
 
-- **Battle Zone (Support):** $47,005
-- **Target (Resistance):** $49,861
-- **Stop-loss (ATR proxy):** $46,871
+- **Battle Zone (Support):** $48,040
+- **Target (Resistance):** $49,867
+- **Stop-loss (ATR proxy):** $47,880
 
 ### Final Entry Signal
 
-- **Action:** Neutral / wait
+- **Action:** Fakeout warning
 - **Validation chain:** Trend -> CVD -> Order Book -> Leverage trap.
 
 ---
 
 ## Ethereum (ETH)
 
-- **Current price:** $1,537
-- **7D change:** -0.59%
-- **30D change:** -7.12%
-- **Trend:** **DOWNTREND**
-- **Momentum:** **WEAK**
+- **Current price:** $1,591
+- **7D change:** 4.35%
+- **30D change:** -4.38%
+- **Trend:** **UPTREND**
+- **Momentum:** **STRONG**
 - **Volatility:** **NORMAL**
 - **Data source:** live
 
 ### Status Pulse (30-Second Context)
 
 - **Tactical regime:** Trend-Following
-- **The vibe:** Persistent sell pressure - avoid fighting momentum.
+- **The vibe:** Aggressive buying detected - trend is currently being respected.
 
 ### Momentum Engine
 
-- **Speedometer (EMA20/EMA50):** $1,546 / $1,555.
-- **Velocity (ROC 6h / 24h):** -0.44% / -1.14%.
-- **Stamina meter (RSI 14):** 31.6
+- **Speedometer (EMA20/EMA50):** $1,568 / $1,562.
+- **Velocity (ROC 6h / 24h):** +2.17% / +3.53%.
+- **Stamina meter (RSI 14):** 61.1
 
 ### Truth Layer (Order Flow & Volume)
 
-- **CVD proxy:** -773.73%.
-- **Validation:** Volume proxy is broadly aligned with price direction.
+- **CVD proxy:** -573.01%.
+- **Fakeout warning:** Price is rising but CVD proxy is not confirming (low-liquidity pump risk).
 - **Order-book imbalance (OBI):** unavailable.
 - **Depth note:** Order book unavailable.
 
@@ -85,13 +85,13 @@ _Generated automatically - 2026-12-29 21:51 UTC_
 
 ### Tactical Levels
 
-- **Battle Zone (Support):** $1,524
-- **Target (Resistance):** $1,588
-- **Stop-loss (ATR proxy):** $1,519
+- **Battle Zone (Support):** $1,537
+- **Target (Resistance):** $1,591
+- **Stop-loss (ATR proxy):** $1,531
 
 ### Final Entry Signal
 
-- **Action:** Neutral / wait
+- **Action:** Fakeout warning
 - **Validation chain:** Trend -> CVD -> Order Book -> Leverage trap.
 
 ---
