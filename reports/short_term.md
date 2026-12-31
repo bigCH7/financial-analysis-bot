@@ -1,14 +1,14 @@
 # Short-Term Crypto Tactical Brief
 
-_Generated automatically - 2026-12-30 23:55 UTC_
+_Generated automatically - 2026-12-31 21:29 UTC_
 
 ## Bitcoin (BTC)
 
-- **Current price:** $49,867
-- **7D change:** 6.09%
-- **30D change:** -16.26%
+- **Current price:** $49,407
+- **7D change:** 0.42%
+- **30D change:** -17.15%
 - **Trend:** **UPTREND**
-- **Momentum:** **STRONG**
+- **Momentum:** **WEAK**
 - **Volatility:** **NORMAL**
 - **Data source:** live
 
@@ -19,13 +19,13 @@ _Generated automatically - 2026-12-30 23:55 UTC_
 
 ### Momentum Engine
 
-- **Speedometer (EMA20/EMA50):** $48,737 / $48,611.
-- **Velocity (ROC 6h / 24h):** +3.09% / +3.80%.
-- **Stamina meter (RSI 14):** 68.1
+- **Speedometer (EMA20/EMA50):** $49,858 / $49,570.
+- **Velocity (ROC 6h / 24h):** -0.45% / +1.20%.
+- **Stamina meter (RSI 14):** 18.6
 
 ### Truth Layer (Order Flow & Volume)
 
-- **CVD proxy:** -824.03%.
+- **CVD proxy:** -1064.39%.
 - **Fakeout warning:** Price is rising but CVD proxy is not confirming (low-liquidity pump risk).
 - **Order-book imbalance (OBI):** unavailable.
 - **Depth note:** Order book unavailable.
@@ -39,8 +39,8 @@ _Generated automatically - 2026-12-30 23:55 UTC_
 ### Tactical Levels
 
 - **Battle Zone (Support):** $48,040
-- **Target (Resistance):** $49,867
-- **Stop-loss (ATR proxy):** $47,880
+- **Target (Resistance):** $49,962
+- **Stop-loss (ATR proxy):** $47,846
 
 ### Final Entry Signal
 
@@ -51,11 +51,11 @@ _Generated automatically - 2026-12-30 23:55 UTC_
 
 ## Ethereum (ETH)
 
-- **Current price:** $1,591
-- **7D change:** 4.35%
-- **30D change:** -4.38%
+- **Current price:** $1,594
+- **7D change:** 2.16%
+- **30D change:** -4.07%
 - **Trend:** **UPTREND**
-- **Momentum:** **STRONG**
+- **Momentum:** **WEAK**
 - **Volatility:** **NORMAL**
 - **Data source:** live
 
@@ -66,13 +66,13 @@ _Generated automatically - 2026-12-30 23:55 UTC_
 
 ### Momentum Engine
 
-- **Speedometer (EMA20/EMA50):** $1,568 / $1,562.
-- **Velocity (ROC 6h / 24h):** +2.17% / +3.53%.
-- **Stamina meter (RSI 14):** 61.1
+- **Speedometer (EMA20/EMA50):** $1,606 / $1,595.
+- **Velocity (ROC 6h / 24h):** -0.92% / +1.71%.
+- **Stamina meter (RSI 14):** 26.9
 
 ### Truth Layer (Order Flow & Volume)
 
-- **CVD proxy:** -573.01%.
+- **CVD proxy:** -818.45%.
 - **Fakeout warning:** Price is rising but CVD proxy is not confirming (low-liquidity pump risk).
 - **Order-book imbalance (OBI):** unavailable.
 - **Depth note:** Order book unavailable.
@@ -86,8 +86,8 @@ _Generated automatically - 2026-12-30 23:55 UTC_
 ### Tactical Levels
 
 - **Battle Zone (Support):** $1,537
-- **Target (Resistance):** $1,591
-- **Stop-loss (ATR proxy):** $1,531
+- **Target (Resistance):** $1,596
+- **Stop-loss (ATR proxy):** $1,530
 
 ### Final Entry Signal
 
