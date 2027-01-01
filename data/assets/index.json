@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T21:41:14.472731+00:00",
-  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2026-12-31 21:12 UTC_",
+  "generated_at": "2027-01-01T21:44:04.494646+00:00",
+  "macro_markdown": "# Long-Term Multi-Asset Analysis Report\n\n_Updated: 2027-01-01 21:35 UTC_",
   "assets": [
     {
       "asset": "bitcoin",
@@ -9,23 +9,23 @@
       "market_type": "crypto",
       "details_page": "btc.html",
       "price": {
-        "current_usd": 49407.0,
+        "current_usd": 47569.0,
         "change_24h_pct": 1.39,
-        "change_7d_pct": 0.42,
-        "change_30d_pct": -17.15
+        "change_7d_pct": -4.6,
+        "change_30d_pct": -19.23
       },
       "indicators": {
-        "trend": "UPTREND",
-        "momentum": "WEAK",
+        "trend": "DOWNTREND",
+        "momentum": "STRONG",
         "volatility": "NORMAL"
       },
       "valuation": {
         "verdict": "Neutral / fair-value zone",
         "band": "fair",
-        "summary_line": "Fair - Strong growth profile - Elevated regulatory risk.",
-        "score": 58.8
+        "summary_line": "Fair - Balanced growth profile - Elevated regulatory risk.",
+        "score": 51.8
       },
-      "updated_at": "2026-12-31T21:41:14.471401+00:00",
+      "updated_at": "2027-01-01T21:44:04.491871+00:00",
       "source": {
         "short_term": "live"
       }
@@ -37,10 +37,10 @@
       "market_type": "crypto",
       "details_page": "eth.html",
       "price": {
-        "current_usd": 1594.0,
+        "current_usd": 1563.0,
         "change_24h_pct": 1.37,
-        "change_7d_pct": 2.16,
-        "change_30d_pct": -4.07
+        "change_7d_pct": -1.55,
+        "change_30d_pct": -4.99
       },
       "indicators": {
         "trend": "UPTREND",
@@ -48,12 +48,12 @@
         "volatility": "NORMAL"
       },
       "valuation": {
-        "verdict": "Constructive long-term setup",
-        "band": "undervalued",
-        "summary_line": "Undervalued - Strong growth profile - Elevated regulatory risk.",
-        "score": 61.3
+        "verdict": "Neutral / fair-value zone",
+        "band": "fair",
+        "summary_line": "Fair - Balanced growth profile - Elevated regulatory risk.",
+        "score": 53.5
       },
-      "updated_at": "2026-12-31T21:41:14.471986+00:00",
+      "updated_at": "2027-01-01T21:44:04.492777+00:00",
       "source": {
         "short_term": "live"
       }
@@ -81,7 +81,7 @@
         "summary_line": "Undervalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 82.9
       },
-      "updated_at": "2026-12-31T21:41:14.472164+00:00",
+      "updated_at": "2027-01-01T21:44:04.493157+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -109,7 +109,7 @@
         "summary_line": "Overvalued - Mixed growth profile - Moderate regulatory risk.",
         "score": 22.9
       },
-      "updated_at": "2026-12-31T21:41:14.472295+00:00",
+      "updated_at": "2027-01-01T21:44:04.493470+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -137,7 +137,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-31T21:41:14.472412+00:00",
+      "updated_at": "2027-01-01T21:44:04.493773+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -165,7 +165,7 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-31T21:41:14.472521+00:00",
+      "updated_at": "2027-01-01T21:44:04.494057+00:00",
       "source": {
         "short_term": "unavailable"
       }
@@ -193,13 +193,27 @@
         "summary_line": "Fair - Mixed growth profile - Moderate regulatory risk.",
         "score": null
       },
-      "updated_at": "2026-12-31T21:41:14.472628+00:00",
+      "updated_at": "2027-01-01T21:44:04.494333+00:00",
       "source": {
         "short_term": "unavailable"
       }
     }
   ],
   "overview_news": [
+    {
+      "title": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
+      "url": "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces",
+      "published_at": "Fri, 01 Jan 2027 16:13:16 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
+    {
+      "title": "10 outrageous forecasts for 2027",
+      "url": "https://www.coindesk.com/opinion/2027/01/01/10-outrageous-forecasts-for-2027",
+      "published_at": "Fri, 01 Jan 2027 15:46:53 +0000",
+      "source": "CoinDesk",
+      "fetch_source": "live"
+    },
     {
       "title": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
       "url": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes",
@@ -253,20 +267,6 @@
       "title": "New York says new stablecoin regime meets GENIUS Act standards",
       "url": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
       "published_at": "Wed, 30 Dec 2026 16:47:55 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
-      "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
-      "published_at": "Wed, 30 Dec 2026 15:11:40 +0000",
-      "source": "CoinDesk",
-      "fetch_source": "live"
-    },
-    {
-      "title": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
-      "url": "https://www.coindesk.com/coindesk-indices/2026/12/30/crypto-long-and-short-10-crypto-predictions-for-2027-and-a-report-card-for-2026",
-      "published_at": "Wed, 30 Dec 2026 15:00:53 +0000",
       "source": "CoinDesk",
       "fetch_source": "live"
     }
